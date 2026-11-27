@@ -43,6 +43,7 @@ const programmes = [
   { icon: 'sprout', title: 'Therapeutic yoga', text: 'Adapted poses and breathing for calm, self-regulation and body awareness.' },
   { icon: 'ear', title: 'Music and rhythm', text: 'Rhythm games for listening, communication and joining in with others.' },
   { icon: 'users', title: 'Social skills groups', text: 'Turn-taking, joint attention, conversation and playing with peers.' },
+  { icon: 'clock', title: 'School readiness programme', text: 'A full morning, 9:30 to 1:30, with one-to-one therapy, group play, snack and lunch.', href: '/school-readiness-program-bangalore' },
   { icon: 'calendar', title: `Summer camp, ${SUMMER_CAMP.months}`, text: 'All five programmes together, every summer, led by our therapists.', href: '#summer-camp' },
 ];
 

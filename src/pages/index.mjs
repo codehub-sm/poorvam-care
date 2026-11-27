@@ -1,7 +1,7 @@
 import { html, urlOf, orgId, bookButton, whatsappButton, serviceList, centresBlock, areasBlock, ctaBand, faqSection, icon } from '../layout.mjs';
 import { story } from '../story.mjs';
 import { head, cards, milestoneLadder, more, photo } from '../ui.mjs';
-import { TAGLINE, STATS, DIRECTOR, CONTACT, LOCATIONS, SERVICES, SISTER, SUMMER_CAMP, GOOGLE_RATING, whatsappLink } from '../site.mjs';
+import { TAGLINE, STATS, DIRECTOR, CONTACT, LOCATIONS, SERVICES, SISTER, SUMMER_CAMP, GOOGLE_RATING, SCHOOL_READINESS as SR, whatsappLink } from '../site.mjs';
 
 const faqs = [
   {
@@ -23,6 +23,10 @@ const faqs = [
   {
     q: 'What is therapeutic enrichment?',
     a: 'Therapeutic enrichment is small-group sessions (sensory art, movement, therapeutic yoga, music and rhythm, and social skills groups) designed for children with developmental differences. Our therapy team runs them, and each child works on their own therapy goals inside the group. <a href="/therapeutic-enrichment">More about enrichment</a>.',
+  },
+  {
+    q: 'Do you have a school readiness programme for children with special needs?',
+    a: `Yes, at both Electronic City centres, from ${SR.startsDisplay}. It runs ${SR.hoursDisplay}, with ${SR.therapies} one-to-one therapy sessions a day, group and play activities, snack time and lunch time. There are only ${SR.seats} seats at each centre. <a href="${SR.page}">About the programme</a>.`,
   },
   {
     q: 'How many sessions does my child need?',

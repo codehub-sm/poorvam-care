@@ -10,7 +10,7 @@
 import { asset, fontHead } from './assets.mjs';
 import {
   PHOTOS, PHOTO_NOTE, SITE_URL, BRAND, TAGLINE, UNIT, GBP_NAME, FORMER_NAME, CONTACT, HOURS, LOCATIONS, SERVICES, ASSESSMENT, NAV, DIRECTOR, AREAS, FAR_AREAS,
-  GOOGLE_RATING, REVIEWER, LEAD_SINKS, GA4_ID, SOCIAL, SISTER, ONLINE, STATS, telLink, whatsappLink, mapEmbedUrl, reviewsUrl,
+  GOOGLE_RATING, REVIEWER, LEAD_SINKS, GA4_ID, SOCIAL, SISTER, ONLINE, STATS, SCHOOL_READINESS, telLink, whatsappLink, mapEmbedUrl, reviewsUrl,
 } from './site.mjs';
 
 export const esc = (v) => String(v ?? '')
@@ -306,7 +306,7 @@ function footer() {
     </div>
     <div>
       <p class="foot__h">Therapies</p>
-      <ul>${SERVICES.map((s) => `<li><a href="${s.page}">${s.label}</a></li>`)}<li><a href="/speech-therapy-for-autism-bangalore">Speech therapy for autism</a></li><li><a href="/speech-therapy-for-speech-delay-bangalore">Speech delay</a></li><li><a href="/early-intervention-for-toddlers-bangalore">Early intervention</a></li><li><a href="/stammering-therapy-for-children-bangalore">Stammering</a></li><li><a href="/feeding-therapy-for-children-bangalore">Feeding therapy</a></li><li><a href="/home-therapy-electronic-city">Therapy at home</a></li><li><a href="/online">Online therapy</a></li><li><a href="/blog">Guides for parents</a></li><li><a href="/faq">Questions</a></li></ul>
+      <ul>${SERVICES.map((s) => `<li><a href="${s.page}">${s.label}</a></li>`)}<li><a href="/speech-therapy-for-autism-bangalore">Speech therapy for autism</a></li><li><a href="/speech-therapy-for-speech-delay-bangalore">Speech delay</a></li><li><a href="/early-intervention-for-toddlers-bangalore">Early intervention</a></li><li><a href="${SCHOOL_READINESS.page}">School readiness programme</a></li><li><a href="/stammering-therapy-for-children-bangalore">Stammering</a></li><li><a href="/feeding-therapy-for-children-bangalore">Feeding therapy</a></li><li><a href="/home-therapy-electronic-city">Therapy at home</a></li><li><a href="/online">Online therapy</a></li><li><a href="/blog">Guides for parents</a></li><li><a href="/faq">Questions</a></li></ul>
     </div>
   </div>
   <div class="wrap foot__base">
@@ -334,7 +334,7 @@ export function bookingForm(id = 'bk', { centre = LOCATIONS[0].id } = {}) {
   <ol class="booking__steps" aria-hidden="true"><li class="is-on">Need</li><li>Where</li><li>You</li></ol>
   <fieldset class="booking__step is-on" data-step="1">
     <legend>What would you like help with?</legend>
-    <div class="chips">${radio('service', ASSESSMENT.id, ASSESSMENT.label, true)}${SERVICES.map((s) => radio('service', s.id, s.label, false))}</div>
+    <div class="chips">${radio('service', ASSESSMENT.id, ASSESSMENT.label, true)}${SERVICES.map((s) => radio('service', s.id, s.label, false))}${radio('service', SCHOOL_READINESS.id, SCHOOL_READINESS.label, false)}</div>
     <p class="booking__label">Child's age</p>
     <div class="chips">${AGES.map((a, i) => radio('age', a, a, i === 1))}</div>
     <button class="btn btn--ink" type="button" data-next>Continue</button>
@@ -395,7 +395,7 @@ function clientConfig() {
     whatsapp: CONTACT.whatsapp,
     hoursDays: HOURS.days,
     saturdayBands: HOURS.saturdayBands.map((id) => HOURS.bands.find((b) => b.id === id)).map((b) => `${b.label} (${b.hint})`),
-    services: Object.fromEntries([[ASSESSMENT.id, ASSESSMENT.short], ...SERVICES.map((s) => [s.id, s.label])]),
+    services: Object.fromEntries([[ASSESSMENT.id, ASSESSMENT.short], ...SERVICES.map((s) => [s.id, s.label]), [SCHOOL_READINESS.id, SCHOOL_READINESS.label]]),
     centres: Object.fromEntries([...LOCATIONS.map((l) => [l.id, l.name]), ['online', 'Online']]),
     theraflowLocations: Object.fromEntries(LOCATIONS.map((l) => [l.id, l.theraflowLocationId])),
     markets: ONLINE.markets.map((m) => m.name),

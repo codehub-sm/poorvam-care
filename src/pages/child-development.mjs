@@ -58,6 +58,7 @@ const concerns = [
   { icon: 'spark', title: 'Meltdowns, attention or ADHD', text: 'Behaviour that gets in the way, focus, and following routines.', href: '/aba-therapy-for-children-bangalore', tone: 'sky' },
   { icon: 'hand', title: 'Sensory needs or clumsiness', text: 'Big reactions to noise or textures, pencil grip, balance, dressing.', href: '/occupational-therapy-for-children-bangalore', tone: 'green' },
   { icon: 'book', title: 'Struggling at school', text: 'Reading, writing or maths that is not clicking.', href: '/special-education-for-children-bangalore', tone: 'teal' },
+  { icon: 'clock', title: 'Not ready for school yet', text: 'A 9:30–1:30 morning programme: 3 one-to-one therapies, group play, snack and lunch.', href: '/school-readiness-program-bangalore', tone: 'teal' },
   { icon: 'users', title: 'Play and making friends', text: 'Small groups for social skills, play and school readiness.', href: '/therapeutic-enrichment', tone: 'aqua' },
   { icon: 'home', title: 'Picky eating or gagging', text: 'Very few foods, trouble chewing, or every meal a battle.', href: '/feeding-therapy-for-children-bangalore', tone: 'green' },
   { icon: 'heart', title: 'Just had a diagnosis', text: 'Guidance on what it means and a plan you can use at home.', href: '/parent-counselling', tone: 'deep' },

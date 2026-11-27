@@ -500,6 +500,16 @@
     "status": "301"
   },
   {
+    "source": "/school-readiness-program-bangalore/",
+    "target": "/school-readiness-program-bangalore",
+    "status": "301"
+  },
+  {
+    "source": "/school-readiness-program-bangalore/index.html",
+    "target": "/school-readiness-program-bangalore",
+    "status": "301"
+  },
+  {
     "source": "/special-education-for-children-bangalore/",
     "target": "/special-education-for-children-bangalore",
     "status": "301"
@@ -767,6 +777,11 @@
   {
     "source": "/parent-counselling",
     "target": "/parent-counselling/index.html",
+    "status": "200"
+  },
+  {
+    "source": "/school-readiness-program-bangalore",
+    "target": "/school-readiness-program-bangalore/index.html",
     "status": "200"
   },
   {

@@ -122,6 +122,27 @@ export const STATS = {
 export const EARLY = { from: '18 months', to: '3 years', page: '/early-intervention-for-toddlers-bangalore' };
 
 /**
+ * School readiness programme (owner, 2026-11-27): a 9:30–1:30 morning at both
+ * centres with three one-to-one therapy sessions, group play, snack and lunch,
+ * from 1 January 2027, 10 seats. ASSUMED, not yet confirmed: the three sessions
+ * are per day, and the 10 seats are per centre. Days per week, age band and who
+ * provides food are not known, so no page states them.
+ */
+export const SCHOOL_READINESS = {
+  id: 'school-readiness',
+  label: 'School readiness programme',
+  short: 'School readiness',
+  page: '/school-readiness-program-bangalore',
+  starts: '2027-01-01',
+  startsDisplay: '1 January 2027',
+  opens: '09:30',
+  closes: '13:30',
+  hoursDisplay: '9:30 am – 1:30 pm',
+  therapies: 3,
+  seats: 10,
+};
+
+/**
  * Therapy at home (owner, 2026-10-16): speech, OT and ABA therapists visit
  * families who live near either centre. Special education and groups stay at
  * the centres. `areas` is the centres' own nearby lists, so the page can't
