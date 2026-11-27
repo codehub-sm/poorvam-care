@@ -1,5 +1,5 @@
 import { html, breadcrumb, byline, whatsappButton, ctaBand, faqSection } from '../../layout.mjs';
-import { head, cards, stats, callout, more, split } from '../../ui.mjs';
+import { head, cards, stats, more, zoneBar } from '../../ui.mjs';
 import { STATS, ONLINE } from '../../site.mjs';
 import {
   SESSION_MINUTES, bookOnline, languageList, disciplineCards, parentViewBand,
@@ -74,8 +74,8 @@ export default {
     <p class="answer">Poorvam Care's RCI-registered therapists, based in Bengaluru, give live one-to-one speech therapy, occupational therapy, behaviour support and learning support over video to children in Singapore. Sessions are ${SESSION_MINUTES} minutes, 3 pm to 8 pm Singapore time, in English or your home language. It is private pay.</p>
     <div class="phero__acts">${bookOnline()}${whatsappButton('Hi Poorvam Care, I would like to know about online therapy for my child in Singapore.')}</div>
     ${stats([
-      { label: 'Session times, Singapore time', value: '3 pm – 8 pm', tone: 'blue' },
-      { label: 'India is behind by', value: '2½ hours', tone: 'green' },
+      { label: 'Sessions, Singapore time', value: '3–8 pm', tone: 'blue' },
+      { label: 'Payment', value: 'Private pay', tone: 'green' },
       { label: 'Languages', value: String(ONLINE.languages.length), tone: 'sky' },
       { label: 'Therapists', value: 'RCI registered', tone: 'teal' },
     ])}
@@ -87,22 +87,17 @@ export default {
     ${head('Can my child have online therapy in Singapore?', 'Families across Singapore book with us. Here is what you should know first.')}
     ${cards([
       { icon: 'chat', title: 'Your family\'s language', text: `Therapy in ${languageList(['English', 'Tamil', 'Hindi', 'Telugu', 'Malayalam', 'Kannada'])}.` },
-      { icon: 'check', title: 'A clear cost up front', text: 'Explained on the consultation call, before you commit.' },
+      { icon: 'check', title: 'Private pay, clear cost', text: 'Explained on the first call. Not claimable on MediSave.' },
       { icon: 'clock', title: 'Singapore time', text: 'Sessions 3 pm to 8 pm, after school and before dinner.' },
       { icon: 'shield', title: 'RCI-registered clinicians', text: `Registered with the Rehabilitation Council of India, with ${STATS.years} years of clinical experience.` },
     ].map((c) => ({ ...c, tone: 'sky' })), { cols: 4 })}
-    ${callout('This is a private-pay service', 'It cannot be claimed on MediSave, MediShield Life or Singapore health insurance.', 'info')}
   </div>
 </section>
 
 <section class="band band--paper">
   <div class="wrap">
-    ${split(`${head('A time zone that works after school', 'Singapore is 2½ hours ahead of India, so your after-school hours are our working afternoon.')}
-      <p>A 3 pm session in Singapore is 12:30 pm in Bengaluru; an 8 pm finish is 5:30 pm. Neither country has daylight saving, so the same weekly slot holds all year.</p>`,
-      stats([
-        { label: 'Your session window, Singapore time', value: '3 pm – 8 pm', tone: 'blue' },
-        { label: 'Same window, India time', value: '12:30 – 5:30 pm', tone: 'green' },
-      ]))}
+    ${head('Your after-school hours, our afternoon', 'Singapore is 2½ hours ahead of India. Neither changes its clocks, so your slot holds all year.')}
+    ${zoneBar([{ name: 'Singapore' }, { name: 'India (Bengaluru)', ahead: -2.5 }], [15, 20])}
   </div>
 </section>
 

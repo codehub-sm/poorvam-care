@@ -698,3 +698,46 @@ caption { caption-side: bottom; text-align: left; padding: 0.75rem 1rem; font-si
   .photo-stage { padding: 1.3rem 0.4rem; margin-top: 0.5rem; }
   .photo-stage .orbit__chip:nth-of-type(3), .photo-stage .orbit__chip:nth-of-type(6) { display: none; }
 }
+
+/* ---------- time-zone bar, day strip, seat meter, tags ---------- */
+.zones { display: grid; gap: 1.1rem; max-width: 52rem; padding: 1.4rem 1.6rem 1rem; background: var(--white); border-radius: var(--r); box-shadow: var(--shadow); }
+.zones__name { margin: 0 0 0.4rem; font-weight: 700; font-size: 0.95rem; color: var(--ink-2); }
+.zones__track { position: relative; height: 2.6rem; border-radius: 999px; background: var(--t); margin-bottom: 1.3rem; }
+.zones__win { position: absolute; top: 0; bottom: 0; display: grid; place-items: center; border-radius: 999px; background: var(--c); color: var(--white); font-family: var(--display); font-weight: 800; font-size: 1rem; white-space: nowrap; }
+.zones__track b { position: absolute; top: 100%; transform: translateX(-50%); margin-top: 0.25rem; font-size: 0.75rem; font-weight: 600; color: var(--ink-3); }
+.zones__track b::before { content: ''; position: absolute; left: 50%; bottom: calc(100% + 0.25rem); width: 1px; height: 0.4rem; background: var(--ink-3); opacity: .4; }
+
+.day { margin: 1.5rem 0 0; }
+.day__track { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; }
+.day__track li { flex-basis: 0; min-width: 0; display: flex; align-items: center; justify-content: center; text-align: center; min-height: 5.5rem; padding: 0.6rem 0.4rem; background: var(--t); color: var(--c); font-weight: 700; font-size: 0.92rem; line-height: 1.2; }
+.day__track li:first-child { border-radius: var(--r) 0 0 var(--r); }
+.day__track li:last-child { border-radius: 0 var(--r) var(--r) 0; }
+.day__track .day--therapy { background: var(--c); color: var(--white); }
+.day__ends { display: flex; justify-content: space-between; margin: 0.4rem 0 0; font-weight: 700; color: var(--ink-2); font-size: 0.95rem; }
+.day__key { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.6rem 1.5rem; }
+.day__key li { position: relative; padding-left: 1.5rem; color: var(--ink-2); font-size: 0.98rem; }
+.day__key li::before { content: ''; position: absolute; left: 0; top: 0.3em; width: 0.95rem; height: 0.95rem; border-radius: 4px; background: var(--c); }
+.day__key strong { color: var(--ink); }
+@media (max-width: 760px) {
+  .day__track { flex-direction: column; gap: 3px; }
+  .day__track li { min-height: 0; padding: 0.7rem 1rem; justify-content: flex-start; text-align: left; flex-grow: 0 !important; }
+  .day__track li:first-child { border-radius: var(--r-sm) var(--r-sm) 0 0; }
+  .day__track li:last-child { border-radius: 0 0 var(--r-sm) var(--r-sm); }
+  .day__ends { display: none; }
+}
+
+.seats { display: grid; gap: 1.2rem; padding: 1.4rem; background: var(--white); border-radius: var(--r); box-shadow: var(--shadow); }
+.seats__row p { margin: 0 0 0.5rem; display: flex; justify-content: space-between; color: var(--ink-2); }
+.seats__row span { font-family: var(--display); font-weight: 800; color: var(--c); }
+.seats__row ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(10, 1fr); gap: 0.4rem; }
+.seats__row li { aspect-ratio: 1; max-width: 2.4rem; border-radius: 30% 30% 12% 12%; background: var(--t); border: 2px solid var(--c); }
+
+.tags { list-style: none; padding: 0; margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.tags li { padding: 0.55rem 1.1rem; border-radius: 999px; background: var(--t); color: var(--c); font-weight: 700; }
+.day__ends { max-width: none; }
+.tags + .section-head { margin-top: 2.6rem; }
+.media__text .steps { grid-template-columns: 1fr; gap: 0.6rem; margin: 1.2rem 0 1.5rem; }
+.media__text .steps li { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem; align-items: center; padding: 0.9rem 1.2rem; }
+.media__text .steps li::before { grid-row: span 2; margin: 0; }
+.media__text .steps strong { margin: 0; }
+.media__vis > .seats { margin-top: 1rem; }

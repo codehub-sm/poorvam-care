@@ -1,5 +1,5 @@
 import { html, breadcrumb, byline, whatsappButton, ctaBand, faqSection } from '../../layout.mjs';
-import { head, cards, stats, callout, more, split } from '../../ui.mjs';
+import { head, cards, stats, callout, more, zoneBar } from '../../ui.mjs';
 import { STATS, ONLINE } from '../../site.mjs';
 import {
   SESSION_MINUTES, bookOnline, languageList, disciplineCards, parentViewBand,
@@ -78,10 +78,10 @@ export default {
     <p class="answer">Poorvam Care's RCI-registered therapists, based in Bengaluru, give live one-to-one speech therapy, occupational therapy, behaviour support and learning support over video to children in Germany. Sessions are ${SESSION_MINUTES} minutes, on weekday afternoons and Saturday mornings German time, in English or an Indian language. It is private pay.</p>
     <div class="phero__acts">${bookOnline()}${whatsappButton('Hi Poorvam Care, I would like to know about online therapy for my child in Germany.')}</div>
     ${stats([
-      { label: 'Weekdays, German time', value: '1 pm – 4 pm', tone: 'blue' },
-      { label: 'Saturdays, German time', value: '9 am – 1 pm', tone: 'green' },
+      { label: 'Weekdays, German time', value: '1–4 pm', tone: 'blue' },
+      { label: 'Saturdays, German time', value: '9 am–1 pm', tone: 'green' },
       { label: 'Languages', value: String(ONLINE.languages.length), tone: 'sky' },
-      { label: 'Therapists', value: 'RCI registered', tone: 'teal' },
+      { label: 'Payment', value: 'Private pay', tone: 'teal' },
     ])}
   </div>
 </section>
@@ -91,22 +91,19 @@ export default {
     ${head('Can my child have online therapy in Germany?', 'Families across Germany book with us. Here is what you should know first.')}
     ${cards([
       { icon: 'chat', title: 'English or your home language', text: `Therapy in ${languageList()}. Not in German.` },
-      { icon: 'check', title: 'A clear cost up front', text: 'Explained on the consultation call, before you commit.' },
-      { icon: 'clock', title: 'German time', text: 'Weekday afternoons and Saturday mornings, the same slot all year.' },
+      { icon: 'check', title: 'Private pay, clear cost', text: 'Explained on the first call. Not billable to German insurers.' },
+      { icon: 'clock', title: 'German time', text: 'Weekday afternoons, Saturday mornings.' },
       { icon: 'shield', title: 'RCI-registered clinicians', text: `Registered with the Rehabilitation Council of India, with ${STATS.years} years of clinical experience.` },
     ].map((c) => ({ ...c, tone: 'deep' })), { cols: 4 })}
-    ${callout('This is a private-pay service', 'It is not billable to statutory health insurance (GKV) or private insurance (PKV). If your child needs therapy in German, or insurance-covered therapy, a local practice is the better choice.', 'info')}
+    ${callout('Need therapy in German, or on insurance?', 'A local practice is the better choice. We are private pay and do not work in German.', 'info')}
   </div>
 </section>
 
 <section class="band band--paper">
   <div class="wrap">
-    ${split(`${head('How the time difference works', 'India is 4½ hours ahead of Germany in winter and 3½ hours ahead in summer.')}
-      <p>A 1 pm session in Berlin is 5:30 pm in Bengaluru in winter. Your slot stays at the same German time all year: when the clocks change in March and October, we move our side.</p>`,
-      stats([
-        { label: 'Weekday window, German time', value: '1 pm – 4 pm', tone: 'blue' },
-        { label: 'Saturday window, German time', value: '9 am – 1 pm', tone: 'green' },
-      ]))}
+    ${head('Weekday afternoons in Germany, evenings in India', 'India is 4½ hours ahead in winter, 3½ in summer. Your slot stays at the same German time; we move ours when the clocks change.')}
+    ${zoneBar([{ name: 'Germany, weekdays' }, { name: 'India, in winter', ahead: 4.5 }], [13, 16])}
+    <p class="mt-2">Saturday mornings too: 9 am to 1 pm German time.</p>
   </div>
 </section>
 

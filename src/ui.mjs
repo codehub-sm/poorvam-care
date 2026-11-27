@@ -119,4 +119,61 @@ export function weekPlan({ session, home, tone: t = 'blue' }) {
 }
 
 
+/* ---------- time, day and seat visuals ---------- */
+
+const clock = (h) => {
+  const hh = ((Math.floor(h) % 24) + 24) % 24; const mm = Math.round((h - Math.floor(h)) * 60);
+  const ap = hh < 12 ? 'am' : 'pm'; const h12 = hh % 12 || 12;
+  return { t: mm ? `${h12}:${String(mm).padStart(2, '0')}` : `${h12}`, ap };
+};
+/** "3 pm – 8 pm" → "3–8 pm"; across noon keeps both: "9 am – 1 pm". */
+export const span = (a, b) => {
+  const x = clock(a); const y = clock(b);
+  return x.ap === y.ap ? `${x.t}⁠–⁠${y.t} ${y.ap}` : `${x.t} ${x.ap} – ${y.t} ${y.ap}`;
+};
+
+/**
+ * The same session window read on two clocks. rows[0] is the family's zone;
+ * each row's `ahead` is hours ahead of rows[0]. The window bar sits at the same
+ * place on every row (it is one moment); the hour ticks slide, which is the
+ * offset made visible. Each row also states its window as text, for readers
+ * and for search.
+ */
+export function zoneBar(rows, [start, end], { pad = 3 } = {}) {
+  const from = Math.floor(start - pad); const to = Math.ceil(end + pad); const w = to - from;
+  const pct = (x) => `${(((x - from) / w) * 100).toFixed(2)}%`;
+  return html`<div class="zones">${rows.map((r, i) => {
+    const off = r.ahead ?? 0;
+    const ticks = [];
+    for (let h = Math.ceil(from + off); h <= to + off; h += 1) if (h % 2 === 0 && h - off > from && h - off < to) ticks.push(h);
+    return `<div class="zones__row tone-${r.tone ?? (i ? 'green' : 'blue')}">
+      <p class="zones__name">${esc(r.name)}</p>
+      <div class="zones__track"><span class="zones__win" style="left:${pct(start)};width:${(((end - start) / w) * 100).toFixed(2)}%">${span(start + off, end + off)}</span>${ticks.map((h) => `<b aria-hidden="true" style="left:${pct(h - off)}">${clock(h).t} ${clock(h).ap}</b>`).join('')}</div>
+    </div>`;
+  })}</div>`;
+}
+
+/**
+ * A day as proportional blocks. items: { label, kind, size? }. `kinds` maps a
+ * kind to { label, tone, text } for the legend. An ordered list, so the
+ * sequence reads the same to a screen reader and a crawler.
+ */
+export function dayStrip(items, kinds, { start, end }) {
+  return html`<figure class="day">
+    <ol class="day__track">${items.map((it) => `<li class="tone-${kinds[it.kind].tone} day--${it.kind}" style="flex-grow:${it.size ?? 1}"><span>${esc(it.label)}</span></li>`)}</ol>
+    <p class="day__ends"><span>${esc(start)}</span><span>${esc(end)}</span></p>
+    <figcaption><ul class="day__key">${Object.values(kinds).map((k) => `<li class="tone-${k.tone}"><strong>${esc(k.label)}</strong> ${esc(k.text)}</li>`)}</ul></figcaption>
+  </figure>`;
+}
+
+/** Seats per centre as a row of seats each, so "limited" is something you can see. */
+export function seatMeter(rows, seats) {
+  return html`<div class="seats">${rows.map((r, i) => `<div class="seats__row tone-${i ? 'green' : 'blue'}"><p><strong>${esc(r)}</strong> <span>${seats} seats</span></p><ol aria-hidden="true">${'<li></li>'.repeat(seats)}</ol></div>`)}</div>`;
+}
+
+/** Short tags: who something is for, in a line the eye takes in at once. */
+export function tags(items, t = 'blue') {
+  return html`<ul class="tags tone-${t}">${items.map((x) => `<li>${esc(x)}</li>`)}</ul>`;
+}
+
 export { photo } from './layout.mjs';

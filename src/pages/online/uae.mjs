@@ -1,5 +1,5 @@
 import { html, breadcrumb, byline, whatsappButton, ctaBand, faqSection } from '../../layout.mjs';
-import { head, cards, stats, callout, more, split } from '../../ui.mjs';
+import { head, cards, stats, callout, more, zoneBar } from '../../ui.mjs';
 import { STATS, ONLINE } from '../../site.mjs';
 import {
   ONLINE_REVIEWED, SESSION_MINUTES, bookOnline, languageList, disciplineCards, parentViewBand,
@@ -73,7 +73,7 @@ export default {
     <p class="answer">Poorvam Care's RCI-registered therapists, based in Bengaluru, give live one-to-one speech therapy, occupational therapy, behaviour support and learning support over video to children in the UAE. Sessions are ${SESSION_MINUTES} minutes, 3 pm to 8 pm UAE time, in English or your home language. It is private pay.</p>
     <div class="phero__acts">${bookOnline()}${whatsappButton('Hi Poorvam Care, I would like to know about online therapy for my child in the UAE.')}</div>
     ${stats([
-      { label: 'Session times, UAE time', value: '3 pm – 8 pm', tone: 'blue' },
+      { label: 'Sessions, UAE time', value: '3–8 pm', tone: 'blue' },
       { label: 'India is ahead by', value: '90 min', tone: 'green' },
       { label: 'Languages', value: String(ONLINE.languages.length), tone: 'sky' },
       { label: 'Therapists', value: 'RCI registered', tone: 'teal' },
@@ -96,12 +96,8 @@ export default {
 
 <section class="band band--paper">
   <div class="wrap">
-    ${split(`${head('The easiest time zone we work with', 'India is 90 minutes ahead of the UAE, so after-school slots line up neatly.')}
-      <p>A 3 pm session in Dubai is 4:30 pm in Bengaluru; an 8 pm finish is 9:30 pm. The UAE has no daylight saving, so the same weekly slot holds all year.</p>`,
-      stats([
-        { label: 'Your session window, UAE time', value: '3 pm – 8 pm', tone: 'blue' },
-        { label: 'Same window, India time', value: '4:30 – 9:30 pm', tone: 'green' },
-      ]))}
+    ${head('The easiest time zone we work with', 'India is 90 minutes ahead of the UAE, and the UAE has no daylight saving, so the same weekly slot holds all year.')}
+    ${zoneBar([{ name: 'UAE' }, { name: 'India (Bengaluru)', ahead: 1.5 }], [15, 20])}
   </div>
 </section>
 
