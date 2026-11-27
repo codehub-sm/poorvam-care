@@ -468,6 +468,8 @@ export function renderPage(page) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="msvalidate.01" content="B008514175438EC25D86BB5386D18F79">
+<meta name="google-site-verification" content="UYqnsxrF2RA7W99XcZ9w5NI81lq0NPfQjZvQvngkx8o">
+<meta name="google-site-verification" content="ikYWtDZVn5tUq_2Y7OCdUvyN6OC59G8Gk91MMRA1qLA">
 <title>${esc(page.title)}</title>
 <meta name="description" content="${esc(page.description)}">
 ${is404 ? '' : `<link rel="canonical" href="${url}">`}
