@@ -1,6 +1,6 @@
 import { html, bookButton, whatsappButton, breadcrumb, serviceList, centresBlock, ctaBand, icon, orgId, directorId, urlOf } from '../layout.mjs';
 import { head, cards, stats, steps, callout, more, split } from '../ui.mjs';
-import { STATS, DIRECTOR, LOCATIONS, SISTER, ONLINE, SUMMER_CAMP } from '../site.mjs';
+import { STATS, DIRECTOR, LOCATIONS, SISTER, ONLINE, SUMMER_CAMP, marketsText } from '../site.mjs';
 
 const PATH = '/about';
 const CRUMB = [['About', PATH]];
@@ -59,7 +59,7 @@ export default {
       ['A small team in Electronic City', 'Speech therapy for children with developmental needs.'],
       ['Six therapies, one team', 'OT, ABA, special education, parent counselling and enrichment added.'],
       ['Two centres', `${LOCATIONS.map((l) => l.short).join(' and ')}, same therapists, same hours.`],
-      ['Online sessions', `Live video therapy for families in ${ONLINE.markets.map((m) => m.name).join(', ').replace(/, ([^,]*)$/, ' and $1')}.`],
+      ['Online sessions', `Live video therapy for families in ${marketsText()}.`],
     ]))}
   </div>
 </section>

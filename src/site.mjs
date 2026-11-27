@@ -190,12 +190,19 @@ export const ASSESSMENT = { id: 'assessment', label: 'Not sure yet: assess my ch
  * Online therapy markets. Licensure follows the CLIENT's location, so the US
  * and Canada are a real gate in the booking flow, not a footer disclaimer.
  */
+const joinAnd = (xs) => xs.join(', ').replace(/, ([^,]*)$/, ' and $1');
+/** "India, Australia, the UAE, Singapore and Germany": the one sentence form of the market list. */
+export const marketsText = () => joinAnd(ONLINE.markets.map((m) => m.inText ?? m.name));
+
 export const ONLINE = {
   page: '/online',
   markets: [
     { id: 'india', name: 'India', page: '/online/india', hreflang: 'en-IN' },
     { id: 'australia', name: 'Australia', page: '/online/australia', hreflang: 'en-AU' },
-    { id: 'uae', name: 'UAE', page: '/online/uae', hreflang: 'en-AE' },
+    { id: 'uae', name: 'UAE', inText: 'the UAE', page: '/online/uae', hreflang: 'en-AE' },
+    // Added 2026-11-27: the centre already sees families here online (owner, via the user).
+    { id: 'singapore', name: 'Singapore', page: '/online/singapore', hreflang: 'en-SG' },
+    { id: 'germany', name: 'Germany', page: '/online/germany', hreflang: 'en-DE' },
   ],
   blocked: ['United States', 'Canada'],
   languages: ['English', 'Hindi', 'Kannada', 'Tamil', 'Telugu', 'Malayalam'],

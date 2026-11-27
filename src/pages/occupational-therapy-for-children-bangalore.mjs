@@ -1,6 +1,6 @@
 import { html, bookButton, callButton, breadcrumb, byline, serviceList, centresBlock, areasBlock, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, callout, steps, signs, weekPlan, more, split } from '../ui.mjs';
-import { STATS, DIRECTOR, CONTACT, LOCATIONS, ONLINE } from '../site.mjs';
+import { STATS, DIRECTOR, CONTACT, LOCATIONS, ONLINE, marketsText } from '../site.mjs';
 
 const PATH = '/occupational-therapy-for-children-bangalore';
 const REVIEWED = '2026-10-11';
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'Can occupational therapy be done online?',
-    a: `Partly. Hands-on sensory work is best at a centre, but OT guidance and parent coaching by video work well for routines, handwriting and home programmes. We offer them to families in ${ONLINE.markets.map((m) => (m.id === 'uae' ? 'the UAE' : m.name)).join(', ').replace(/, ([^,]*)$/, ' and $1')}. <a href="/online/occupational-therapy">How online OT works</a>.`,
+    a: `Partly. Hands-on sensory work is best at a centre, but OT guidance and parent coaching by video work well for routines, handwriting and home programmes. We offer them to families in ${marketsText()}. <a href="/online/occupational-therapy">How online OT works</a>.`,
   },
 ];
 

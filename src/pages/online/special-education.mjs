@@ -1,6 +1,6 @@
 import { html, bookButton, whatsappButton, breadcrumb, byline, faqSection, ctaBand } from '../../layout.mjs';
 import { head, cards, stats, callout, steps, weekPlan, more } from '../../ui.mjs';
-import { ONLINE } from '../../site.mjs';
+import { ONLINE, marketsText } from '../../site.mjs';
 import { onlineSchema, parentViewSection, marketsSection, otherOnline } from './speech-therapy.mjs';
 
 const PATH = '/online/special-education';
@@ -145,7 +145,7 @@ export default {
 
 ${parentViewSection(TONE)}
 
-${marketsSection('Who can book online special education', 'Sessions are open to families living in India, Australia and the UAE. The team is based in Bengaluru.', TONE)}
+${marketsSection('Who can book online special education', `Sessions are open to families living in ${marketsText()}. The team is based in Bengaluru.`, TONE)}
 
 <section class="band band--paper">
   <div class="wrap">

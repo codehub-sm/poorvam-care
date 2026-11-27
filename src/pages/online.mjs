@@ -1,9 +1,9 @@
 import { html, bookButton, whatsappButton, breadcrumb, byline, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, callout, steps, weekPlan, more } from '../ui.mjs';
-import { STATS, DIRECTOR, ONLINE, LOCATIONS } from '../site.mjs';
+import { STATS, DIRECTOR, ONLINE, LOCATIONS, marketsText } from '../site.mjs';
 
 /*
- * The online therapy hub, plus the blocks the three country pages share.
+ * The online therapy hub, plus the blocks the country pages share.
  * Online is not a local service: every /online page sets `local: false` and
  * mentions Bengaluru only as where the team is based.
  */
@@ -131,6 +131,8 @@ const MARKET_INFO = {
   india: { icon: 'pin', tone: 'blue', text: 'Sessions 9 am to 8 pm, India time. RCI is the registration that applies in India.' },
   australia: { icon: 'globe', tone: 'green', text: 'Sessions 3 pm to 8 pm, your local time. Self- and plan-managed NDIS families can use us.' },
   uae: { icon: 'globe', tone: 'teal', text: 'Sessions 3 pm to 8 pm, UAE time. India is only 90 minutes ahead.' },
+  singapore: { icon: 'globe', tone: 'sky', text: 'Sessions 3 pm to 8 pm, Singapore time. India is 2½ hours behind.' },
+  germany: { icon: 'globe', tone: 'deep', text: 'Weekday afternoons and Saturday mornings, German time, in English or an Indian language.' },
 };
 
 const faqs = [
@@ -140,7 +142,7 @@ const faqs = [
   },
   {
     q: 'Which countries do you serve?',
-    a: 'Families living in <a href="/online/india">India</a>, <a href="/online/australia">Australia</a> and <a href="/online/uae">the UAE</a>, across all four online therapies. Elsewhere it depends on local rules for therapists, which vary a great deal. Tell us your country when you book and we will confirm straight away whether we can help.',
+    a: `Families living in ${ONLINE.markets.map((m) => `<a href="${m.page}">${m.inText ?? m.name}</a>`).join(', ').replace(/, ([^,]*)$/, ' and $1')}, across all four online therapies. Elsewhere it depends on local rules for therapists, which vary a great deal. Tell us your country when you book and we will confirm straight away whether we can help.`,
   },
   {
     q: 'How much does it cost?',
@@ -172,7 +174,7 @@ export default {
   path: PATH,
   photo: 'online',
   title: 'Online Therapy for Children | Speech, OT & ABA | Poorvam Care',
-  description: 'Live online speech therapy, occupational therapy, behaviour therapy and special education for children in India, Australia and the UAE. RCI-registered therapists.',
+  description: `Live online speech therapy, OT, behaviour therapy and special education for children in ${marketsText()}. RCI-registered therapists.`,
   reviewed: REVIEWED,
   local: false,
   current: PATH,
@@ -191,7 +193,7 @@ export default {
   <div class="wrap">
     ${breadcrumb([['Online therapy', PATH]])}
     <h1>Online therapy for children, wherever you are</h1>
-    <p class="answer">Poorvam Care's RCI-registered therapists, based in Bengaluru, run live one-to-one video sessions in speech therapy, occupational therapy, behaviour therapy and special education for children in India, Australia and the UAE, in English or five Indian languages, with you involved throughout.</p>
+    <p class="answer">Poorvam Care's RCI-registered therapists, based in Bengaluru, run live one-to-one video sessions in speech therapy, occupational therapy, behaviour therapy and special education for children in ${marketsText()}, in English or five Indian languages, with you involved throughout.</p>
     <div class="phero__acts">${bookOnline()}${whatsappButton('Hi Poorvam Care, I would like to know about online therapy for my child.')}</div>
     ${stats([
       { label: 'Countries we serve', value: String(ONLINE.markets.length), tone: 'blue' },
@@ -206,7 +208,7 @@ export default {
   <div class="wrap">
     ${head('Where are you based?', 'Session times and the rules that apply differ by country. Pick yours.')}
     ${cards(ONLINE.markets.map((m) => ({ ...MARKET_INFO[m.id], href: m.page, title: `Online therapy in ${m.name}` })), { cols: 3 })}
-    ${callout('Not available in the United States or Canada', `Licensure for therapy follows where the child lives, not where the therapist is. Our therapists are registered in India, so we cannot work with families living in the ${ONLINE.blocked.join(' or ')}.`, 'info')}
+    ${callout('Not available in the United States or Canada', `Therapy licensing rules in the ${ONLINE.blocked.join(' and ')} mean we cannot work with families living there. Tell us your country when you book and we confirm straight away whether we can help.`, 'info')}
   </div>
 </section>
 

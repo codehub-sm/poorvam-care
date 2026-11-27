@@ -1,6 +1,6 @@
 import { html, bookingForm, callButton, whatsappButton, breadcrumb, centreCard, faqSection, icon } from '../layout.mjs';
 import { head, cards } from '../ui.mjs';
-import { CONTACT, HOURS, LOCATIONS, ONLINE, telLink, whatsappLink } from '../site.mjs';
+import { CONTACT, HOURS, LOCATIONS, ONLINE, telLink, whatsappLink, marketsText } from '../site.mjs';
 
 const faqs = [
   {
@@ -64,7 +64,7 @@ export default {
   <div class="wrap book-grid">
     <div class="book-grid__head">
       <h2>Send us a request</h2>
-      <p class="lede">Tell us what you are seeing. We call or WhatsApp you within one working day to plan the first visit, at a centre or online from ${ONLINE.markets.map((m) => m.name).join(', ')}.</p>
+      <p class="lede">Tell us what you are seeing. We call or WhatsApp you within one working day to plan the first visit, at a centre or online from ${marketsText()}.</p>
     </div>
     <div class="book-grid__form panel">${bookingForm('bk-contact')}</div>
   </div>

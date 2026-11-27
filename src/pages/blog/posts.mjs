@@ -9,7 +9,7 @@
  */
 import { html, bookButton, callButton, breadcrumb, byline, faqSection, ctaBand, orgId, urlOf } from '../../layout.mjs';
 import { cards as cardList, callout, signs as signList, steps, milestoneLadder, weekPlan } from '../../ui.mjs';
-import { SITE_URL, BRAND, STATS, DIRECTOR, CONTACT, SISTER } from '../../site.mjs';
+import { SITE_URL, BRAND, STATS, DIRECTOR, CONTACT, SISTER, marketsText } from '../../site.mjs';
 
 /** The signs list has no bottom margin of its own; in prose the next paragraph needs air. */
 const signs = (items) => signList(items).replace('class="signs"', 'class="signs" style="margin-bottom:1.5rem"');
@@ -331,7 +331,7 @@ const aba = {
     { q: 'Is ABA therapy only for autism?', a: 'No. ABA is most often used with autistic children, but it can help any child who needs to learn new skills or reduce challenging behaviours, including children with ADHD, intellectual disabilities or other developmental conditions.' },
     { q: 'How many hours of ABA does a child need?', a: 'Research shows the greatest benefits when ABA starts early (ideally before age 5) and is intensive, typically 20 to 40 hours a week, but meaningful progress is possible at any age and at lower intensity. We recommend hours after assessing your child.' },
     { q: 'Does ABA at Poorvam Care use punishment?', a: 'No. We use only positive, evidence-based strategies: praise, preferred activities, token systems and visual supports, inside play that keeps children motivated.' },
-    { q: 'Is ABA available online?', a: 'Yes. Behaviour therapy and parent training run as live video sessions for families in India, Australia and the UAE. <a href="/online/behavioural-therapy">How online behaviour therapy works</a>.' },
+    { q: 'Is ABA available online?', a: `Yes. Behaviour therapy and parent training run as live video sessions for families in ${marketsText()}. <a href="/online/behavioural-therapy">How online behaviour therapy works</a>.` },
   ],
   article: () => html`
 <p class="lede">If your child has been diagnosed with autism spectrum disorder (ASD), you've almost certainly come across the term "ABA therapy".</p>

@@ -456,7 +456,7 @@ export function renderPage(page) {
   const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
   const og = page.ogImage ?? `${SITE_URL}/assets/img/og.png`;
   const local = page.local !== false;
-  // The hub and the three country pages are one hreflang cluster, as on the React site.
+  // The hub and the country pages are one hreflang cluster, as on the React site.
   const cluster = [ONLINE.page, ...ONLINE.markets.map((m) => m.page)];
   const hreflang = cluster.includes(page.path)
     ? [...ONLINE.markets.map((m) => `<link rel="alternate" hreflang="${m.hreflang}" href="${urlOf(m.page)}">`), `<link rel="alternate" hreflang="x-default" href="${urlOf(ONLINE.page)}">`].join('\n')

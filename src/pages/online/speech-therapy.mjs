@@ -1,6 +1,6 @@
 import { html, bookButton, whatsappButton, breadcrumb, byline, faqSection, ctaBand, orgId, urlOf } from '../../layout.mjs';
 import { head, cards, stats, callout, steps, weekPlan, more } from '../../ui.mjs';
-import { STATS, ONLINE, SERVICES, SISTER } from '../../site.mjs';
+import { STATS, ONLINE, SERVICES, SISTER, marketsText } from '../../site.mjs';
 
 /*
  * The four /online/<therapy> pages answer "does online therapy work for my
@@ -72,7 +72,7 @@ export function marketsSection(h2, lede, tone) {
   <div class="wrap">
     ${head(h2, lede)}
     ${cards(ONLINE.markets.map((m) => ({ icon: 'globe', title: m.name, text: 'Time zones, languages and booking for families living there.', href: m.page, tone })), { cols: 3, compact: true })}
-    ${callout('Not available in the United States or Canada', `A therapist must be licensed where the child lives, not where the therapist sits. We cannot offer sessions to families in the ${ONLINE.blocked.join(' or ')}, so the booking form will tell you before you send anything.`, 'info')}
+    ${callout('Not available in the United States or Canada', `Therapy licensing rules in the ${ONLINE.blocked.join(' and ')} mean we cannot offer sessions to families living there, so the booking form tells you before you send anything.`, 'info')}
   </div>
 </section>`;
 }
@@ -231,7 +231,7 @@ export default {
 
 ${parentViewSection(TONE)}
 
-${marketsSection('Who can book online speech therapy', 'Sessions are open to families living in India, Australia and the UAE. The team is based in Bengaluru.', TONE)}
+${marketsSection('Who can book online speech therapy', `Sessions are open to families living in ${marketsText()}. The team is based in Bengaluru.`, TONE)}
 
 <section class="band band--paper">
   <div class="wrap">

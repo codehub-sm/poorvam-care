@@ -1,7 +1,7 @@
 import { html, urlOf, orgId, bookButton, whatsappButton, serviceList, centresBlock, areasBlock, ctaBand, faqSection, icon } from '../layout.mjs';
 import { story } from '../story.mjs';
 import { head, cards, milestoneLadder, more, photo } from '../ui.mjs';
-import { TAGLINE, STATS, DIRECTOR, CONTACT, LOCATIONS, SERVICES, SISTER, SUMMER_CAMP, GOOGLE_RATING, SCHOOL_READINESS as SR, whatsappLink } from '../site.mjs';
+import { TAGLINE, STATS, DIRECTOR, CONTACT, LOCATIONS, SERVICES, SISTER, SUMMER_CAMP, GOOGLE_RATING, SCHOOL_READINESS as SR, whatsappLink, marketsText } from '../site.mjs';
 
 const faqs = [
   {
@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: 'Do you offer online therapy or teletherapy?',
-    a: 'Yes. Speech therapy, occupational therapy guidance, behaviour therapy and parent training, and special education are available as live video sessions for families in India, Australia and the UAE. Many local families also mix online sessions with visits to a centre. <a href="/online">How online therapy works</a>.',
+    a: `Yes. Speech therapy, occupational therapy guidance, behaviour therapy and parent training, and special education are available as live video sessions for families in ${marketsText()}. Many local families also mix online sessions with visits to a centre. <a href="/online">How online therapy works</a>.`,
   },
 ];
 
@@ -58,7 +58,7 @@ const quick = [
   { href: '/book?service=assessment', book: 'assessment', ico: 'search', c: 'var(--green-d)', t: 'var(--t-green)', h: 'Book an assessment', s: 'Not sure what your child needs? Start here.' },
   { href: '/speech-therapy-for-speech-delay-bangalore', ico: 'speech', c: 'var(--blue)', t: 'var(--t-blue)', h: 'Late to talk', s: 'What to expect by each age, and when to act' },
   { href: '/speech-therapy-for-autism-bangalore', ico: 'blocks', c: 'var(--sky)', t: 'var(--t-sky)', h: 'Autism support', s: 'Speech, OT and ABA from one plan' },
-  { href: '/online', ico: 'video', c: 'var(--green-d)', t: 'var(--t-green)', h: 'Online therapy', s: 'Live video sessions, India, Australia, UAE' },
+  { href: '/online', ico: 'video', c: 'var(--green-d)', t: 'var(--t-green)', h: 'Online therapy', s: 'Live video sessions in five countries' },
 ];
 
 const signs = [

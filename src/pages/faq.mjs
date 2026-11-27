@@ -62,7 +62,7 @@ const GROUPS = [
       },
       {
         q: 'Do you offer online therapy?',
-        a: `Yes, live 45-minute video sessions for families in ${list(ONLINE.markets.map((m) => m.name))}. We cannot see children living in the ${list(ONLINE.blocked)}, because therapy licensing follows where the child lives. Many Bengaluru families also mix online sessions with centre visits. <a href="/online">How online therapy works</a>.`,
+        a: `Yes, live 45-minute video sessions for families in ${list(ONLINE.markets.map((m) => m.name))}. We cannot see children living in the ${list(ONLINE.blocked)}, because of therapy licensing rules there. Many Bengaluru families also mix online sessions with centre visits. <a href="/online">How online therapy works</a>.`,
       },
     ],
   },

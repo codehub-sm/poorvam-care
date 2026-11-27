@@ -1,11 +1,11 @@
 import { html, bookButton, whatsappButton, breadcrumb, byline, serviceList, centresBlock, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, callout, steps, more } from '../ui.mjs';
-import { STATS, DIRECTOR, CONTACT, LOCATIONS, ONLINE } from '../site.mjs';
+import { STATS, DIRECTOR, CONTACT, LOCATIONS, ONLINE, marketsText } from '../site.mjs';
 
 const PATH = '/parent-counselling';
 const REVIEWED = '2026-10-11';
 const LABEL = 'Parent counselling';
-const markets = ONLINE.markets.map((m) => (m.id === 'uae' ? 'the UAE' : m.name)).join(', ').replace(/, ([^,]*)$/, ' and $1');
+const markets = marketsText();
 
 const faqs = [
   {

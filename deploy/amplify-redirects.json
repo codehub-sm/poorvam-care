@@ -430,6 +430,16 @@
     "status": "301"
   },
   {
+    "source": "/online/germany/",
+    "target": "/online/germany",
+    "status": "301"
+  },
+  {
+    "source": "/online/germany/index.html",
+    "target": "/online/germany",
+    "status": "301"
+  },
+  {
     "source": "/online/india/",
     "target": "/online/india",
     "status": "301"
@@ -447,6 +457,16 @@
   {
     "source": "/online/occupational-therapy/index.html",
     "target": "/online/occupational-therapy",
+    "status": "301"
+  },
+  {
+    "source": "/online/singapore/",
+    "target": "/online/singapore",
+    "status": "301"
+  },
+  {
+    "source": "/online/singapore/index.html",
+    "target": "/online/singapore",
     "status": "301"
   },
   {
@@ -745,6 +765,11 @@
     "status": "200"
   },
   {
+    "source": "/online/germany",
+    "target": "/online/germany/index.html",
+    "status": "200"
+  },
+  {
     "source": "/online/india",
     "target": "/online/india/index.html",
     "status": "200"
@@ -752,6 +777,11 @@
   {
     "source": "/online/occupational-therapy",
     "target": "/online/occupational-therapy/index.html",
+    "status": "200"
+  },
+  {
+    "source": "/online/singapore",
+    "target": "/online/singapore/index.html",
     "status": "200"
   },
   {

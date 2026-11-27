@@ -1,6 +1,6 @@
 import { html, bookingForm, callButton, whatsappButton, icon } from '../layout.mjs';
 import { cards } from '../ui.mjs';
-import { CONTACT, HOURS, LOCATIONS, ONLINE, STATS } from '../site.mjs';
+import { CONTACT, HOURS, LOCATIONS, ONLINE, STATS, marketsText } from '../site.mjs';
 
 /**
  * The booking endpoints. Both hold the same three-step form inline; /online/enquiry
@@ -42,7 +42,7 @@ function bookPage({ path, title, description, h1, lede, centre, crumb, photo }) 
         { icon: 'shield', title: 'RCI-registered therapists', text: `Registered with the Rehabilitation Council of India. ${STATS.years} years in practice.`, tone: 'blue' },
         { icon: 'chat', title: 'In your family\'s language', text: `${ONLINE.languages.join(', ')}.`, tone: 'green' },
         { icon: 'clock', title: 'Hours', text: `${HOURS.display}. ${HOURS.closedDisplay}.`, tone: 'sky' },
-        { icon: 'pin', title: 'Two centres and online', text: `${LOCATIONS.map((l) => l.name).join(' and ')}, or video from ${ONLINE.markets.map((m) => m.name).join(', ')}.`, tone: 'teal' },
+        { icon: 'pin', title: 'Two centres and online', text: `${LOCATIONS.map((l) => l.name).join(' and ')}, or video from ${marketsText()}.`, tone: 'teal' },
       ], { cols: 2, compact: true })}
       <p class="mt-2">Cost depends on what your child needs, so we go through it properly on the call rather than quoting a figure that may not apply. You will have a clear plan and price before anything starts.</p>
       <div class="phero__acts">${callButton()}${whatsappButton(undefined, 'btn btn--wa')}</div>
@@ -68,7 +68,7 @@ export default [
   bookPage({
     path: '/online/enquiry',
     title: 'Book an Online Consultation | Poorvam Online Therapy',
-    description: 'Request an online consultation with an RCI-registered therapist to talk through whether video therapy suits your child. Families in India, Australia and the UAE.',
+    description: `Ask an RCI-registered therapist whether video therapy suits your child. Online consultations for families in ${marketsText()}.`,
     h1: 'Book your online consultation',
     lede: 'A call with an RCI-registered therapist about what you are seeing, how we would approach it online, and whether online therapy is right for your child.',
     centre: 'online',
