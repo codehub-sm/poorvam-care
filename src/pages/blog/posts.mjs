@@ -9,7 +9,7 @@
  */
 import { html, bookButton, callButton, breadcrumb, byline, faqSection, ctaBand, orgId, urlOf } from '../../layout.mjs';
 import { cards as cardList, callout, signs as signList, steps, milestoneLadder, weekPlan } from '../../ui.mjs';
-import { SITE_URL, BRAND, STATS, DIRECTOR, CONTACT, SISTER, marketsText } from '../../site.mjs';
+import { SITE_URL, BRAND, STATS, DIRECTOR, CONTACT, SISTER, marketsText, CHILD_HEARING_NOTE } from '../../site.mjs';
 
 /** The signs list has no bottom margin of its own; in prose the next paragraph needs air. */
 const signs = (items) => signList(items).replace('class="signs"', 'class="signs" style="margin-bottom:1.5rem"');
@@ -58,7 +58,7 @@ const tenSigns = {
   related: ['speech-therapy-2-year-olds-bangalore', 'why-early-intervention-matters', SERVICE.delay],
   faqs: [
     { q: 'At what age should I worry about my child\'s speech?', a: 'Book an assessment if your baby is not babbling by 12 months, has no single words by 16 months, or is not joining two words by 24 months. A child of any age who loses words they used to say should be seen soon.' },
-    { q: 'Can a hearing problem cause speech delay?', a: `Yes. A child who cannot hear speech clearly will be slow to copy it, so hearing is checked first when speech is late. Our sister clinic, <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a>, tests babies and children in Electronic City.` },
+    { q: 'Can a hearing problem cause speech delay?', a: `Yes. A child who cannot hear speech clearly will be slow to copy it, so hearing is checked first when speech is late. ${CHILD_HEARING_NOTE}` },
     { q: 'What happens at a speech assessment at Poorvam Care?', a: 'A speech-language pathologist plays with your child and checks understanding, talking, sounds and social communication, and listens to what you have noticed. You leave with a plain answer and, if therapy is needed, a plan with goals and how many sessions a week.' },
   ],
   article: () => html`
@@ -82,7 +82,7 @@ ${signs([
 <h2>1. Not babbling by 12 months</h2>
 <p>Babbling, those repetitive sounds like "ba-ba-ba" or "ma-ma-ma", is a baby's way of practising speech. By around 12 months, most babies babble freely and experiment with different sounds.</p>
 <p>If your baby is quiet and rarely produces babble sounds, this could be an early indicator of a speech or language delay. Early evaluation can help rule out hearing issues and other concerns.</p>
-${callout('Rule out hearing first', `Frequent ear infections, not turning to sounds, or babble that stops can all point to hearing. Our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests babies and children in Electronic City.`, 'info')}
+${callout('Rule out hearing first', `Frequent ear infections, not turning to sounds, or babble that stops can all point to hearing. ${CHILD_HEARING_NOTE}`, 'info')}
 
 <h2>2. No single words by 16 months</h2>
 <p>By 16 months, most children say at least a handful of recognisable words, simple ones like "mama", "dada", "no" or "ball".</p>
@@ -183,7 +183,7 @@ ${signs([
   'Mainly communicating through gestures or sounds rather than words',
 ])}
 <p>If your child shows any of these signs, a professional evaluation, not a "wait and see" approach, is the right choice. Research clearly shows that <strong>early intervention leads to better outcomes</strong>, and there is no benefit to waiting.</p>
-${callout('Check hearing, and see a doctor if words are lost', `Late talking can start with hearing, so a hearing test is a sensible first step: <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests young children. A child who loses words should also see a paediatrician or developmental paediatrician.`, 'warn')}
+${callout('Check hearing, and see a doctor if words are lost', `Late talking can start with hearing, so a hearing test is a sensible first step. ${CHILD_HEARING_NOTE} A child who loses words should also see a paediatrician or developmental paediatrician.`, 'warn')}
 
 <h2>What does speech therapy for a 2-year-old look like?</h2>
 <p>Many parents imagine speech therapy as formal drills and exercises in a clinical setting. For 2-year-olds, it looks very different, and that's by design.</p>

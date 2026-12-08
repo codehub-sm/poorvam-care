@@ -10,7 +10,7 @@
 import { asset, fontHead } from './assets.mjs';
 import {
   PHOTOS, PHOTO_NOTE, SITE_URL, BRAND, TAGLINE, UNIT, GBP_NAME, FORMER_NAME, CONTACT, HOURS, LOCATIONS, SERVICES, ASSESSMENT, NAV, DIRECTOR, AREAS, FAR_AREAS,
-  GOOGLE_RATING, REVIEWER, LEAD_SINKS, GA4_ID, SOCIAL, SISTER, ONLINE, STATS, SCHOOL_READINESS, telLink, whatsappLink, mapEmbedUrl, reviewsUrl,
+  GOOGLE_RATING, REVIEWER, LEAD_SINKS, GA4_ID, SOCIAL, SISTER, ONLINE, STATS, SCHOOL_READINESS, ADULT_SPEECH, telLink, whatsappLink, mapEmbedUrl, reviewsUrl,
 } from './site.mjs';
 
 export const esc = (v) => String(v ?? '')
@@ -243,7 +243,7 @@ export function baseSchema() {
       '@id': orgId,
       name: BRAND,
       alternateName: [FORMER_NAME, 'Poorvam Child Development Centre', 'Poorvam Early Intervention Centre'],
-      description: `Early intervention centre for children aged ${STATS.ages}: speech therapy, occupational therapy, ABA, special education, therapeutic enrichment and parent counselling at two centres in Electronic City, Bengaluru, and online.`,
+      description: `Early intervention centre for children aged ${STATS.ages}: speech therapy, occupational therapy, ABA, special education, therapeutic enrichment and parent counselling at two centres in Electronic City, Bengaluru, and online. Speech, voice and stammering therapy is also offered to teenagers and adults, including after a stroke.`,
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/assets/img/logo.jpg`,
       slogan: TAGLINE,
@@ -302,11 +302,11 @@ function footer() {
     </div>`)}
     <div>
       <p class="foot__h">Online therapy</p>
-      <ul><li><a href="${ONLINE.page}">How online therapy works</a></li>${ONLINE.markets.map((m) => `<li><a href="${m.page}">Online in ${m.name}</a></li>`).join('')}<li><a href="/online/speech-therapy">Online speech therapy</a></li><li><a href="/online/occupational-therapy">Online OT</a></li><li><a href="/online/behavioural-therapy">Online behaviour therapy</a></li><li><a href="/online/special-education">Online special education</a></li></ul>
+      <ul><li><a href="${ONLINE.page}">How online therapy works</a></li>${ONLINE.markets.map((m) => `<li><a href="${m.page}">Online in ${m.name}</a></li>`).join('')}<li><a href="/online/speech-therapy">Online speech therapy</a></li><li><a href="${ADULT_SPEECH.onlinePage}">Online speech therapy for adults</a></li><li><a href="/online/occupational-therapy">Online OT</a></li><li><a href="/online/behavioural-therapy">Online behaviour therapy</a></li><li><a href="/online/special-education">Online special education</a></li></ul>
     </div>
     <div>
       <p class="foot__h">Therapies</p>
-      <ul>${SERVICES.map((s) => `<li><a href="${s.page}">${s.label}</a></li>`)}<li><a href="/speech-therapy-for-autism-bangalore">Speech therapy for autism</a></li><li><a href="/speech-therapy-for-speech-delay-bangalore">Speech delay</a></li><li><a href="/early-intervention-for-toddlers-bangalore">Early intervention</a></li><li><a href="${SCHOOL_READINESS.page}">School readiness programme</a></li><li><a href="/stammering-therapy-for-children-bangalore">Stammering</a></li><li><a href="/feeding-therapy-for-children-bangalore">Feeding therapy</a></li><li><a href="/home-therapy-electronic-city">Therapy at home</a></li><li><a href="/online">Online therapy</a></li><li><a href="/blog">Guides for parents</a></li><li><a href="/faq">Questions</a></li></ul>
+      <ul>${SERVICES.map((s) => `<li><a href="${s.page}">${s.label}</a></li>`)}<li><a href="/autism-therapy-for-children-bangalore">Autism therapy</a></li><li><a href="/adhd-therapy-for-children-bangalore">ADHD therapy</a></li><li><a href="/speech-therapy-for-autism-bangalore">Speech therapy for autism</a></li><li><a href="${ADULT_SPEECH.page}">Speech therapy for adults</a></li><li><a href="/speech-therapy-for-speech-delay-bangalore">Speech delay</a></li><li><a href="/early-intervention-for-toddlers-bangalore">Early intervention</a></li><li><a href="${SCHOOL_READINESS.page}">School readiness programme</a></li><li><a href="/stammering-therapy-for-children-bangalore">Stammering</a></li><li><a href="/feeding-therapy-for-children-bangalore">Feeding therapy</a></li><li><a href="/home-therapy-electronic-city">Therapy at home</a></li><li><a href="/online">Online therapy</a></li><li><a href="/blog">Guides for parents</a></li><li><a href="/faq">Questions</a></li></ul>
     </div>
   </div>
   <div class="wrap foot__base">
@@ -325,7 +325,7 @@ function contactBar() {
 </div>`;
 }
 
-const AGES = ['Under 2', '2–3', '4–6', '7–10', '11+'];
+const AGES = ['Under 2', '2–3', '4–6', '7–10', '11–17', 'Adult'];
 
 /** The booking form. Lives in every page's sheet, and inline on /book, /contact and /online/enquiry. */
 export function bookingForm(id = 'bk', { centre = LOCATIONS[0].id } = {}) {
@@ -335,7 +335,7 @@ export function bookingForm(id = 'bk', { centre = LOCATIONS[0].id } = {}) {
   <fieldset class="booking__step is-on" data-step="1">
     <legend>What would you like help with?</legend>
     <div class="chips">${radio('service', ASSESSMENT.id, ASSESSMENT.label, true)}${SERVICES.map((s) => radio('service', s.id, s.label, false))}${radio('service', SCHOOL_READINESS.id, SCHOOL_READINESS.label, false)}</div>
-    <p class="booking__label">Child's age</p>
+    <p class="booking__label">Age of the child or adult</p>
     <div class="chips">${AGES.map((a, i) => radio('age', a, a, i === 1))}</div>
     <button class="btn btn--ink" type="button" data-next>Continue</button>
   </fieldset>

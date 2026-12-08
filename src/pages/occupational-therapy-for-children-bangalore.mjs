@@ -99,7 +99,7 @@ export default {
   <div class="wrap">
     ${head('What occupational therapy helps with', 'OT is about the everyday jobs of childhood: playing, eating, dressing, learning and staying calm enough to do them.')}
     ${cards(helps.map((h) => ({ ...h, tone: 'green' })), { cols: 3 })}
-    <p class="mt-2">Picky eating or gagging at new foods? See <a href="/feeding-therapy-for-children-bangalore">feeding therapy</a>, which our OT and speech teams run together. Live near Electronic City? Ask about <a href="/home-therapy-electronic-city">OT at home</a>.</p>
+    <p class="mt-2">Picky eating or gagging at new foods? See <a href="/feeding-therapy-for-children-bangalore">feeding therapy</a>, which our OT and speech teams run together. Live near Electronic City? Ask about <a href="/home-therapy-electronic-city">OT at home</a>. See how OT fits into <a href="/autism-therapy-for-children-bangalore">autism therapy</a> and <a href="/adhd-therapy-for-children-bangalore">ADHD therapy</a>.</p>
   </div>
 </section>
 

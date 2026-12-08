@@ -1,6 +1,6 @@
 import { html, bookButton, callButton, breadcrumb, byline, centresBlock, areasBlock, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, callout, steps, more, split, milestoneLadder, weekPlan } from '../ui.mjs';
-import { DIRECTOR, CONTACT, LOCATIONS, SISTER, EARLY, HOME_VISITS } from '../site.mjs';
+import { DIRECTOR, CONTACT, LOCATIONS, SISTER, EARLY, HOME_VISITS, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const PATH = EARLY.page;
 const REVIEWED = '2026-10-16';
@@ -105,7 +105,7 @@ export default {
   <div class="wrap">
     ${split(`${head('Is your toddler on track?', 'Find your child\'s age. If they are not doing what is listed yet, it is worth asking.')}
       <p>Toddlers develop at different speeds. Boys, twins, children born early and children learning two languages can be a little later, but they should still move forward each month.</p>
-      <p>Not turning to sounds, or many ear infections? A hearing test comes first. Our sister clinic, <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a>, tests toddlers in Electronic City.</p>`, milestoneLadder({ highlight: '18 months' }))}
+      <p>Not turning to sounds, or many ear infections? A hearing test comes first. ${CHILD_HEARING_NOTE}</p>`, milestoneLadder({ highlight: '18 months' }))}
   </div>
 </section>
 

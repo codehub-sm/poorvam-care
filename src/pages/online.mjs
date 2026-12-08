@@ -216,7 +216,7 @@ export default {
   <div class="wrap">
     ${head('What we offer online', 'Four therapies. Each page is honest about what works over video and what really needs a room.')}
     ${disciplineCards()}
-    <p class="mt-2">Families near Bengaluru can also come to a centre for <a href="/occupational-therapy-for-children-bangalore">occupational therapy</a>, <a href="/speech-therapy-for-autism-bangalore">speech therapy for autism</a>, <a href="/speech-therapy-for-speech-delay-bangalore">speech delay</a> or <a href="/therapeutic-enrichment">therapeutic enrichment groups</a>.</p>
+    <p class="mt-2">Families near Bengaluru can also come to a centre for <a href="/occupational-therapy-for-children-bangalore">occupational therapy</a>, <a href="/speech-therapy-for-autism-bangalore">speech therapy for autism</a>, <a href="/speech-therapy-for-speech-delay-bangalore">speech delay</a> or <a href="/therapeutic-enrichment">therapeutic enrichment groups</a>. Teenagers and adults who stammer, have a voice problem or are recovering speech after a stroke can book <a href="/online/speech-therapy-for-adults">online speech therapy for adults</a>.</p>
   </div>
 </section>
 

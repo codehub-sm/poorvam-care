@@ -1,6 +1,6 @@
 import { html, bookButton, callButton, breadcrumb, byline, serviceList, centresBlock, areasBlock, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, callout, more, split, milestoneLadder, weekPlan } from '../ui.mjs';
-import { STATS, DIRECTOR, CONTACT, LOCATIONS, SISTER } from '../site.mjs';
+import { STATS, DIRECTOR, CONTACT, LOCATIONS, SISTER, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const PATH = '/speech-therapy-for-speech-delay-bangalore';
 const REVIEWED = '2026-10-11';
@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: 'What causes speech delay in children?',
-    a: `Hearing problems, difficulty with the mouth movements for speech, developmental conditions such as autism or ADHD, too little back-and-forth talk, and premature birth can all play a part. Often there is no single clear cause. A speech-language pathologist looks for the likely reasons and plans therapy around them. Hearing is checked first, at our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a>.`,
+    a: `Hearing problems, difficulty with the mouth movements for speech, developmental conditions such as autism or ADHD, too little back-and-forth talk, and premature birth can all play a part. Often there is no single clear cause. A speech-language pathologist looks for the likely reasons and plans therapy around them. Hearing is checked first, by an audiologist your paediatrician or ENT doctor refers you to.`,
   },
   {
     q: 'How long does speech therapy take for speech delay?',
@@ -127,7 +127,7 @@ export default {
 <section class="band band--paper">
   <div class="wrap">
     ${head('When it might not be just speech', 'Some signs need a check alongside therapy. We will tell you if we see them.')}
-    ${callout('Rule out hearing first', `Frequent ear infections, not turning to sounds or speech that stalls can all point to hearing. Our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests children's hearing in Electronic City.`, 'info')}
+    ${callout('Rule out hearing first', `Frequent ear infections, not turning to sounds or speech that stalls can all point to hearing. ${CHILD_HEARING_NOTE}`, 'info')}
     ${callout('See a paediatrician soon if your child loses words', 'A child who stops using words they had, stops babbling, or loses other skills should be seen by a paediatrician or developmental paediatrician as well as a therapist.', 'warn')}
     ${more('Other reasons we refer to a doctor', '<p>We refer to an ENT for suspected tongue-tie that affects feeding or speech, to a paediatric neurologist for seizures, and to a developmental paediatrician when a formal diagnosis of autism or ADHD may be needed. Therapy can start while you wait for those appointments.</p>')}
   </div>

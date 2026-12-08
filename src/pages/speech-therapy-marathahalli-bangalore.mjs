@@ -1,6 +1,6 @@
 import { html, bookButton, callButton, breadcrumb, byline, serviceList, centreCard, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, steps, callout, weekPlan, more, split } from '../ui.mjs';
-import { STATS, DIRECTOR, CONTACT, LOCATIONS, HOURS, SISTER } from '../site.mjs';
+import { STATS, DIRECTOR, CONTACT, LOCATIONS, HOURS, SISTER, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const PATH = '/speech-therapy-marathahalli-bangalore';
 const REVIEWED = '2026-10-11';
@@ -100,7 +100,7 @@ export default {
   <div class="wrap">
     ${head('What our speech therapists work on', 'The assessment shows your child\'s strengths and what to work on first.')}
     ${cards(helps.map((h) => ({ ...h, tone: 'blue' })), { cols: 3, compact: true })}
-    ${callout('Not sure it is speech? Check hearing first', `Frequent ear infections, or not turning to sounds, can point to hearing. Our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests children of all ages.`, 'info')}
+    ${callout('Not sure it is speech? Check hearing first', `Frequent ear infections, or not turning to sounds, can point to hearing. ${CHILD_HEARING_NOTE}`, 'info')}
   </div>
 </section>
 

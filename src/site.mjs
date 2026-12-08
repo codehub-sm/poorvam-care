@@ -235,10 +235,36 @@ export const SOCIAL = [
 /** Hearing is its own brand; Care links across where a parent is unsure. */
 export const SISTER = { name: 'Poorvam Hearing', url: 'https://poorvamhearing.com', childHearing: 'https://poorvamhearing.com/child-hearing.html' };
 
+/**
+ * Children's hearing (owner, 2026-11-14 and 2026-12-08): Poorvam Hearing tests
+ * adults only and does not do OAE or BERA. A child's hearing test is done at a
+ * hospital audiology department or an ENT clinic. Every page that says "check
+ * hearing first" ends with this one sentence, so no page can promise a test
+ * the clinics don't do. The link goes to the sister site's page that explains
+ * where children are tested.
+ */
+export const CHILD_HEARING_NOTE = `Ask your paediatrician or an ENT doctor to arrange a child's hearing test. Our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests adults only, and explains where children are tested.`;
+
+/**
+ * Speech therapy for adults (owner, 2026-12-08): speech, voice and stammering
+ * therapy is offered to every age from 18 months, including adults, and the
+ * team sees people after a stroke. At both centres and online. Occupational
+ * therapy, ABA, special education and the groups stay children's services
+ * (STATS.ages). Nothing else about adult work is known (no swallowing therapy,
+ * no hospital visits), so no page states it.
+ */
+export const ADULT_SPEECH = {
+  page: '/speech-therapy-for-adults-bangalore',
+  onlinePage: '/online/speech-therapy-for-adults',
+  label: 'Speech therapy for adults',
+  blurb: 'Stammering, voice problems and speech after a stroke, for teenagers and adults.',
+  covers: ['stammering', 'voice problems', 'speech and language after a stroke'],
+};
+
 export const NAV = [
   { label: 'Speech', href: '/speech-therapy-electronic-city' },
   { label: 'OT', href: '/occupational-therapy-for-children-bangalore' },
-  { label: 'Autism', href: '/speech-therapy-for-autism-bangalore' },
+  { label: 'Autism', href: '/autism-therapy-for-children-bangalore' },
   { label: 'All therapies', href: '/child-development' },
   { label: 'Online', href: '/online' },
   { label: 'Centres', href: '/contact' },

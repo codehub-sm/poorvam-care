@@ -1,7 +1,7 @@
 import { html, urlOf, orgId, bookButton, whatsappButton, serviceList, centresBlock, areasBlock, ctaBand, faqSection, icon } from '../layout.mjs';
 import { story } from '../story.mjs';
 import { head, cards, milestoneLadder, more, photo } from '../ui.mjs';
-import { TAGLINE, STATS, DIRECTOR, CONTACT, LOCATIONS, SERVICES, SISTER, SUMMER_CAMP, GOOGLE_RATING, SCHOOL_READINESS as SR, whatsappLink, marketsText } from '../site.mjs';
+import { TAGLINE, STATS, DIRECTOR, CONTACT, LOCATIONS, SERVICES, SISTER, SUMMER_CAMP, GOOGLE_RATING, SCHOOL_READINESS as SR, whatsappLink, marketsText, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const faqs = [
   {
@@ -131,7 +131,7 @@ ${story()}
       <div>
         ${head('Talking milestones, age by age', 'What most children say by each age. If your child is a step or two behind, it is worth asking early.')}
         <p>Children develop at different speeds, and boys, twins and children learning two languages can be a little later. What matters is steady progress. A child who has stalled, or lost words they had, should be seen soon.</p>
-        <p>Unsure whether it is hearing or speech? A hearing test comes first. Our sister clinic, <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a>, tests babies and children in Electronic City.</p>
+        <p>Unsure whether it is hearing or speech? A hearing test comes first. ${CHILD_HEARING_NOTE}</p>
         <p><a href="/speech-therapy-for-speech-delay-bangalore">Read about speech delay</a></p>
       </div>
       ${milestoneLadder()}
@@ -143,6 +143,7 @@ ${story()}
   <div class="wrap">
     ${head('Six therapies, one team', 'Your child\'s therapists plan together, so speech, movement, behaviour and learning goals pull the same way.')}
     ${serviceList()}
+    <p class="mt-2">By need: <a href="/autism-therapy-for-children-bangalore">autism therapy</a>, <a href="/adhd-therapy-for-children-bangalore">ADHD therapy</a>, <a href="/speech-therapy-for-speech-delay-bangalore">speech delay</a> and <a href="/stammering-therapy-for-children-bangalore">stammering</a>. For teenagers and adults: <a href="/speech-therapy-for-adults-bangalore">speech, voice and stammering therapy</a>. Comparing centres? Read <a href="/how-to-choose-child-therapy-centre-bangalore">how to choose a therapy centre</a>.</p>
   </div>
 </section>
 

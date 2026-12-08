@@ -1,6 +1,6 @@
 import { html, bookButton, whatsappButton, breadcrumb, serviceList, centresBlock, ctaBand, icon, orgId, directorId, urlOf } from '../layout.mjs';
 import { head, cards, stats, steps, callout, more, split } from '../ui.mjs';
-import { STATS, DIRECTOR, LOCATIONS, SISTER, ONLINE, SUMMER_CAMP, marketsText } from '../site.mjs';
+import { STATS, DIRECTOR, LOCATIONS, SISTER, ONLINE, SUMMER_CAMP, marketsText, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const PATH = '/about';
 const CRUMB = [['About', PATH]];
@@ -101,7 +101,7 @@ export default {
       { icon: 'shield', tone: 'blue', title: 'RCI registered', text: 'Our therapists are registered with the Rehabilitation Council of India, the national body for rehabilitation professionals.' },
       { icon: 'users', tone: 'green', title: 'ISHA membership', text: 'Our director belongs to the Indian Speech and Hearing Association, the professional body for speech and hearing in India.' },
     ], { cols: 2 })}
-    ${callout('Hearing tests are at our sister clinic', `Poorvam Care does not test hearing. Hearing tests and hearing aids for children and adults are at <a href="${SISTER.url}" rel="noopener">${SISTER.name}</a>, in the same building as our Phase 1 centre. If hearing might be behind a speech delay, start with a <a href="${SISTER.childHearing}" rel="noopener">child hearing test</a>.`, 'info')}
+    ${callout('Hearing tests are at our sister clinic', `Poorvam Care does not test hearing. Hearing tests and hearing aids for adults are at <a href="${SISTER.url}" rel="noopener">${SISTER.name}</a>, in the same building as our Phase 1 centre. If hearing might be behind a child's speech delay, a hearing test comes first. ${CHILD_HEARING_NOTE}`, 'info')}
   </div>
 </section>
 

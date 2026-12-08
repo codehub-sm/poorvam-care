@@ -45,7 +45,7 @@ const faqs = [
 export default {
   path: PATH,
   title: 'Speech Therapy & Child Development Centre Electronic City Phase 2',
-  description: 'Poorvam Care in Ananth Nagar, Electronic City Phase 2: speech therapy, OT, ABA and special education for ages 2–14. Above the Bata showroom, open Mon–Sat.',
+  description: 'Poorvam Care in Ananth Nagar, Electronic City Phase 2: speech therapy, OT, ABA and special education from 18 months. Above the Bata showroom, open Mon–Sat.',
   current: '/contact',
   breadcrumb: [['Centres', '/contact'], ['Electronic City Phase 2', PATH]],
   faqs,

@@ -41,6 +41,11 @@ const faqs = [
   },
 ];
 
+faqs.push({
+  q: 'Do you treat teenagers and adults who stammer?',
+  a: 'Yes. Our speech-language pathologists see teenagers and adults who stammer, at both Electronic City centres and online. <a href="/speech-therapy-for-adults-bangalore#stammering">Stammering therapy for adults</a>.',
+});
+
 const when = [
   'It has lasted more than six months',
   'Your child pushes, blinks or tenses to get words out',

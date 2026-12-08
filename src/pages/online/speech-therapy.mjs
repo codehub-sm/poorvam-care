@@ -197,7 +197,7 @@ export default {
       <caption>How we decide at the consultation. We tell you plainly if online is not the right fit.</caption>
     </table></div>
     ${callout('If your child needs to be seen in person', 'In Bengaluru, the same team sees children at our <a href="/speech-therapy-electronic-city">speech therapy centres in Electronic City</a>. Anywhere else, we will say so on the consultation and help you look for someone local.', 'info')}
-    ${callout('Check hearing first if you are unsure', `Frequent ear infections, not turning to sounds, or speech that stalls can point to hearing. Ask an audiologist near you for a hearing test. In Bengaluru, our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests children of all ages.`, 'warn')}
+    ${callout('Check hearing first if you are unsure', `Frequent ear infections, not turning to sounds, or speech that stalls can point to hearing. Ask your paediatrician or an ENT doctor near you to arrange a hearing test.`, 'warn')}
   </div>
 </section>
 

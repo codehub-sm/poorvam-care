@@ -62,7 +62,7 @@ const concerns = [
   { icon: 'users', title: 'Play and making friends', text: 'Small groups for social skills, play and school readiness.', href: '/therapeutic-enrichment', tone: 'aqua' },
   { icon: 'home', title: 'Picky eating or gagging', text: 'Very few foods, trouble chewing, or every meal a battle.', href: '/feeding-therapy-for-children-bangalore', tone: 'green' },
   { icon: 'heart', title: 'Just had a diagnosis', text: 'Guidance on what it means and a plan you can use at home.', href: '/parent-counselling', tone: 'deep' },
-  { icon: 'ear', title: 'Worried about hearing', text: `Not turning to sounds, or many ear infections. ${SISTER.name} tests children.`, href: SISTER.childHearing, tone: 'blue' },
+  { icon: 'ear', title: 'Worried about hearing', text: 'Not turning to sounds, or many ear infections. Ask your paediatrician or an ENT for a hearing test first.', href: SISTER.childHearing, tone: 'blue' },
 ];
 
 const leave = [
@@ -166,6 +166,7 @@ export default {
   <div class="wrap">
     ${head('All six therapies, one team', 'Your child\'s therapists plan together, so speech, movement, behaviour and learning goals pull the same way.')}
     ${serviceList()}
+    <p class="mt-2">By need: <a href="/autism-therapy-for-children-bangalore">autism therapy</a>, <a href="/adhd-therapy-for-children-bangalore">ADHD therapy</a>, <a href="/speech-therapy-for-speech-delay-bangalore">speech delay</a> and <a href="/stammering-therapy-for-children-bangalore">stammering</a>. For teenagers and adults: <a href="/speech-therapy-for-adults-bangalore">speech, voice and stammering therapy</a>. Comparing centres? Read <a href="/how-to-choose-child-therapy-centre-bangalore">how to choose a therapy centre</a>.</p>
     ${more('How we work with every child', `<p><strong>Assessment first.</strong> Every child is assessed before therapy starts, across all the areas that matter, so the plan is built on what your child can do now.</p>
       <p><strong>One plan, written goals.</strong> No two children are alike. Each child gets an individual plan with specific, measurable goals that every therapist on the team works towards.</p>
       <p><strong>Parents as partners.</strong> You get parent training, a home programme and progress updates in the parent view on your phone, so therapy carries on between sessions. Led by <a href="/about#${DIRECTOR.id}">${DIRECTOR.name}</a>, ${DIRECTOR.credentials}.</p>`)}

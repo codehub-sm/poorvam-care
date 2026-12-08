@@ -147,6 +147,7 @@ export default {
   <div class="wrap">
     ${head('Related therapies', 'Many children need ABA with one or two other therapies. All of it is under one roof, from one plan.')}
     ${serviceList(PATH)}
+    <p class="mt-2">See how ABA fits with the other therapies for <a href="/autism-therapy-for-children-bangalore">autism</a> and for <a href="/adhd-therapy-for-children-bangalore">ADHD</a>.</p>
     <div class="wrap--narrow">${byline('11 October 2026')}</div>
   </div>
 </section>

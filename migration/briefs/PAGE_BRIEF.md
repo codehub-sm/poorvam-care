@@ -46,7 +46,7 @@ Before writing, run `node migration/old.mjs <path>`. It prints the live page's t
 6. **Internal links**: keep linking to the sibling pages the old page linked to (see `internalLinks`), plus 3–6 contextual links.
 
 ## Facts you may state
-- Everything in `src/site.mjs`: two centres (addresses, landmarks, access: Phase 1 has a lift, Phase 2 is up a flight of stairs with no lift), hours Mon–Sat 9 am – 7 pm at both, phone/WhatsApp +91 88848 64343, email, ages 2–14, 13+ years, 1000+ families, RCI-registered team, the director Apoorva Rai (MASLP, RCI registered, ISHA member), the six therapies, online therapy for India, Australia and the UAE only (US and Canada are closed: licensure follows where the child lives), the summer therapy camp every April–May.
+- Everything in `src/site.mjs`: two centres (addresses, landmarks, access: Phase 1 has a lift, Phase 2 is up a flight of stairs with no lift), hours Mon–Sat 9 am – 7 pm at both, phone/WhatsApp +91 88848 64343, email, children aged 18 months–14 years (and speech, voice and stammering therapy for teenagers and adults, including after a stroke: `ADULT_SPEECH`), 13+ years, 1000+ families, RCI-registered team, the director Apoorva Rai (MASLP, RCI registered, ISHA member), the six therapies, online therapy for the markets in `ONLINE.markets` only (US and Canada are closed: licensure follows where the child lives), the summer therapy camp every April–May.
 - Sessions are 45 to 60 minutes. Online sessions run 45 minutes. Families get a parent view on their phone (schedule, goals, session notes, home practice, messaging, billing).
 - The team calls back within one working day of a booking request.
 - Things the live page says about method (what happens in OT, what ABA involves, what special education covers) you may keep, rewritten in plain words.
@@ -58,7 +58,7 @@ Before writing, run `node migration/old.mjs <path>`. It prints the live page's t
 - Reviews, testimonials, star ratings, patient stories or quotes. The live site has three unattributed testimonials; drop them and note it in your report.
 - Invented numbers (success rates, waiting times, therapist counts, "hundreds of children"), equipment names, hospital tie-ups, insurance, awards, guarantees of outcomes or timelines.
 - Medical claims that therapy "cures" autism or anything else. Autism is not a disease; therapy builds skills and independence.
-- A hearing test offered by Poorvam Care. Hearing is the sister brand: link `SISTER.childHearing` (https://poorvamhearing.com/child-hearing.html) when hearing might be the issue.
+- A hearing test offered by Poorvam Care, or a child's hearing test at Poorvam Hearing. Poorvam Hearing tests adults only and does not do OAE or BERA (owner, 2026-11-14 and 2026-12-08). When a child's hearing might be the issue, end with `CHILD_HEARING_NOTE` from `site.mjs`.
 
 ## Voice
 - Readers are parents, mostly on phones, often worried. Plain words, short sentences, second person, speakable aloud on a call. Warm, not clinical; honest, never fear-selling.

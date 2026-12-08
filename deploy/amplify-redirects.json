@@ -200,6 +200,26 @@
     "status": "301"
   },
   {
+    "source": "/adhd-therapy-for-children-bangalore/",
+    "target": "/adhd-therapy-for-children-bangalore",
+    "status": "301"
+  },
+  {
+    "source": "/adhd-therapy-for-children-bangalore/index.html",
+    "target": "/adhd-therapy-for-children-bangalore",
+    "status": "301"
+  },
+  {
+    "source": "/autism-therapy-for-children-bangalore/",
+    "target": "/autism-therapy-for-children-bangalore",
+    "status": "301"
+  },
+  {
+    "source": "/autism-therapy-for-children-bangalore/index.html",
+    "target": "/autism-therapy-for-children-bangalore",
+    "status": "301"
+  },
+  {
     "source": "/blog/10-signs-child-needs-speech-therapy/",
     "target": "/blog/10-signs-child-needs-speech-therapy",
     "status": "301"
@@ -400,6 +420,16 @@
     "status": "301"
   },
   {
+    "source": "/how-to-choose-child-therapy-centre-bangalore/",
+    "target": "/how-to-choose-child-therapy-centre-bangalore",
+    "status": "301"
+  },
+  {
+    "source": "/how-to-choose-child-therapy-centre-bangalore/index.html",
+    "target": "/how-to-choose-child-therapy-centre-bangalore",
+    "status": "301"
+  },
+  {
     "source": "/occupational-therapy-for-children-bangalore/",
     "target": "/occupational-therapy-for-children-bangalore",
     "status": "301"
@@ -480,6 +510,16 @@
     "status": "301"
   },
   {
+    "source": "/online/speech-therapy-for-adults/",
+    "target": "/online/speech-therapy-for-adults",
+    "status": "301"
+  },
+  {
+    "source": "/online/speech-therapy-for-adults/index.html",
+    "target": "/online/speech-therapy-for-adults",
+    "status": "301"
+  },
+  {
     "source": "/online/speech-therapy/",
     "target": "/online/speech-therapy",
     "status": "301"
@@ -557,6 +597,16 @@
   {
     "source": "/speech-therapy-electronic-city/index.html",
     "target": "/speech-therapy-electronic-city",
+    "status": "301"
+  },
+  {
+    "source": "/speech-therapy-for-adults-bangalore/",
+    "target": "/speech-therapy-for-adults-bangalore",
+    "status": "301"
+  },
+  {
+    "source": "/speech-therapy-for-adults-bangalore/index.html",
+    "target": "/speech-therapy-for-adults-bangalore",
     "status": "301"
   },
   {
@@ -647,6 +697,16 @@
   {
     "source": "/about",
     "target": "/about/index.html",
+    "status": "200"
+  },
+  {
+    "source": "/adhd-therapy-for-children-bangalore",
+    "target": "/adhd-therapy-for-children-bangalore/index.html",
+    "status": "200"
+  },
+  {
+    "source": "/autism-therapy-for-children-bangalore",
+    "target": "/autism-therapy-for-children-bangalore/index.html",
     "status": "200"
   },
   {
@@ -750,6 +810,11 @@
     "status": "200"
   },
   {
+    "source": "/how-to-choose-child-therapy-centre-bangalore",
+    "target": "/how-to-choose-child-therapy-centre-bangalore/index.html",
+    "status": "200"
+  },
+  {
     "source": "/occupational-therapy-for-children-bangalore",
     "target": "/occupational-therapy-for-children-bangalore/index.html",
     "status": "200"
@@ -790,6 +855,11 @@
     "status": "200"
   },
   {
+    "source": "/online/speech-therapy-for-adults",
+    "target": "/online/speech-therapy-for-adults/index.html",
+    "status": "200"
+  },
+  {
     "source": "/online/speech-therapy",
     "target": "/online/speech-therapy/index.html",
     "status": "200"
@@ -827,6 +897,11 @@
   {
     "source": "/speech-therapy-electronic-city",
     "target": "/speech-therapy-electronic-city/index.html",
+    "status": "200"
+  },
+  {
+    "source": "/speech-therapy-for-adults-bangalore",
+    "target": "/speech-therapy-for-adults-bangalore/index.html",
     "status": "200"
   },
   {

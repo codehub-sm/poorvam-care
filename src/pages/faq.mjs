@@ -44,6 +44,18 @@ const GROUPS = [
         a: 'Therapeutic enrichment is small-group sessions (sensory art, movement, therapeutic yoga, music and rhythm, and social skills groups) designed for children with developmental differences. They are not general activity classes: our therapy team runs them, and each session connects back to your child\'s own goals. <a href="/therapeutic-enrichment">More about enrichment</a>.',
       },
       {
+        q: 'Do you offer therapy for children with ADHD?',
+        a: 'Yes. Behaviour therapy with parent training, occupational therapy and special education work from one plan for children with ADHD. We do not diagnose ADHD or prescribe medication: that is done by a developmental paediatrician or child psychiatrist. <a href="/adhd-therapy-for-children-bangalore">ADHD therapy</a>.',
+      },
+      {
+        q: 'Do you offer speech therapy for adults?',
+        a: 'Yes. Speech, voice and stammering therapy is open to every age from 18 months, including teenagers and adults, and we see people recovering speech and language after a stroke, at both centres and online. Our other therapies are for children up to 14. <a href="/speech-therapy-for-adults-bangalore">Speech therapy for adults</a>.',
+      },
+      {
+        q: 'How do I choose between therapy centres?',
+        a: 'Ask every centre the same questions: who will see your child and their registration, whether there is an assessment first, whether goals are written down, how parents are involved, and what a session costs. <a href="/how-to-choose-child-therapy-centre-bangalore">How to choose a child therapy centre</a>.',
+      },
+      {
         q: 'Do you run a summer therapy camp?',
         a: `Yes, every ${SUMMER_CAMP.months}. The camp has sensory art, therapeutic yoga, movement, music and rhythm, and social skills groups for children with autism, ADHD, speech delay and other developmental differences, led by our therapists. Call or WhatsApp ${CONTACT.phoneDisplay} for this year's dates.`,
       },

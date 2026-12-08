@@ -1,6 +1,6 @@
 import { html, bookButton, callButton, breadcrumb, byline, serviceList, centresBlock, areasBlock, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, callout, steps, soundAgeChart, weekPlan, more, split } from '../ui.mjs';
-import { STATS, DIRECTOR, CONTACT, LOCATIONS, AREAS, SISTER } from '../site.mjs';
+import { STATS, DIRECTOR, CONTACT, LOCATIONS, AREAS, SISTER, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const PATH = '/speech-therapy-electronic-city';
 const REVIEWED = '2026-10-11';
@@ -118,7 +118,7 @@ export default {
 <section class="band band--paper">
   <div class="wrap">
     ${head('When to see a doctor as well', 'Some signs need a medical check alongside therapy. We will tell you if we see them.')}
-    ${callout('Get a hearing test first if you are unsure', `Frequent ear infections, not turning to sounds or speech that stalls can all point to hearing. Our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests children of all ages in Electronic City.`, 'info')}
+    ${callout('Get a hearing test first if you are unsure', `Frequent ear infections, not turning to sounds or speech that stalls can all point to hearing. ${CHILD_HEARING_NOTE}`, 'info')}
     ${callout('See a paediatrician soon if your child loses words', 'A child who stops using words they had, stops babbling, or loses other skills should be seen by a paediatrician or developmental paediatrician as well as a therapist.', 'warn')}
     ${more('Other reasons we refer to a doctor', '<p>We refer to an ENT for suspected tongue-tie that affects feeding or speech, to a paediatric neurologist for seizures or regression, and to a developmental paediatrician when a formal diagnosis of autism or ADHD is needed. Therapy can start while you wait for those appointments.</p>')}
   </div>
@@ -129,6 +129,7 @@ export default {
     ${head('More than speech therapy', 'Many children need two kinds of help. All of it is under one roof, from one plan.')}
     ${serviceList(PATH)}
     <p class="mt-2">Toddler under 3? See <a href="/early-intervention-for-toddlers-bangalore">early intervention</a>. Chewing or eating problems? See <a href="/feeding-therapy-for-children-bangalore">feeding therapy</a>. Live near Electronic City and would rather not travel? Ask about <a href="/home-therapy-electronic-city">speech therapy at home</a>.</p>
+    <p>Teenager or adult? See <a href="/speech-therapy-for-adults-bangalore">speech therapy for adults</a>, for stammering, voice and speech after a stroke.</p>
     <div class="wrap--narrow">${byline('11 October 2026')}</div>
   </div>
 </section>

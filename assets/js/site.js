@@ -139,7 +139,7 @@
 
   function summary(b) {
     return 'Hi ' + PC.brand + ', I would like to book: ' + b.service +
-      '\nChild’s age: ' + b.age +
+      '\nAge: ' + b.age +
       '\n' + (b.online ? 'Online, from ' + b.country : 'Centre: ' + b.centre + '\nWhen: ' + b.day + ', ' + b.slot) +
       '\nName: ' + b.name + '\nPhone: ' + b.phone + (b.note ? '\nNoticed: ' + b.note : '');
   }

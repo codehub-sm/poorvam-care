@@ -141,7 +141,7 @@ export default {
     ${split(`${head('Which children benefit from special education?', 'Children with these needs often learn better with a special educator.')}
       ${cards(who.map((t) => ({ icon: 'child', title: t, tone: 'teal' })), { cols: 2, compact: true })}`,
       `<div><p><strong>Signs worth an assessment</strong></p>${signs(checks)}</div>`)}
-    ${callout('Check hearing and vision first', `A child who cannot hear or see the board clearly can look like a child who cannot learn. Ask your paediatrician about an eye test, and our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests children's hearing. A formal diagnosis of a learning disability comes from a clinical psychologist or developmental paediatrician.`, 'info')}
+    ${callout('Check hearing and vision first', `A child who cannot hear or see the board clearly can look like a child who cannot learn. Ask your paediatrician about an eye test and a hearing test. A formal diagnosis of a learning disability comes from a clinical psychologist or developmental paediatrician.`, 'info')}
   </div>
 </section>
 
@@ -149,6 +149,7 @@ export default {
   <div class="wrap">
     ${head('Related therapies', 'Our special educators plan with the rest of the team, so your child\'s goals line up across the week.')}
     ${serviceList(PATH)}
+    <p class="mt-2">Attention and organisation the main worry? See <a href="/adhd-therapy-for-children-bangalore">ADHD therapy</a>. Autistic child? See <a href="/autism-therapy-for-children-bangalore">autism therapy</a>.</p>
     <div class="wrap--narrow">${byline('11 October 2026')}</div>
   </div>
 </section>

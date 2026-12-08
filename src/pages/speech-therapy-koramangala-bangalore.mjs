@@ -1,6 +1,6 @@
 import { html, bookButton, callButton, breadcrumb, byline, serviceList, centreCard, areasBlock, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, steps, callout, more, split } from '../ui.mjs';
-import { STATS, DIRECTOR, CONTACT, LOCATIONS, SISTER } from '../site.mjs';
+import { STATS, DIRECTOR, CONTACT, LOCATIONS, SISTER, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const PATH = '/speech-therapy-koramangala-bangalore';
 const REVIEWED = '2026-10-11';
@@ -130,7 +130,7 @@ export default {
       <thead><tr><th></th><th>At the Phase 1 centre</th><th>Online from home</th></tr></thead>
       <tbody>${compare.map(([a, b, c]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join('')}</tbody>
     </table></div>
-    ${callout('Not sure it is speech? Check hearing first', `Frequent ear infections, or not turning to sounds, can point to hearing. Our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests children in Electronic City.`, 'info')}
+    ${callout('Not sure it is speech? Check hearing first', `Frequent ear infections, or not turning to sounds, can point to hearing. ${CHILD_HEARING_NOTE}`, 'info')}
   </div>
 </section>
 

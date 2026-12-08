@@ -45,7 +45,7 @@ const faqs = [
 export default {
   path: PATH,
   title: 'Early Intervention Centre in Electronic City Phase 1, Bangalore',
-  description: 'Poorvam Care on Hulimangla Road, Electronic City Phase 1: speech therapy, OT, ABA and special education for ages 2–14. Lift access, open Mon–Sat 9 am – 7 pm.',
+  description: 'Poorvam Care on Hulimangla Road, Electronic City Phase 1: speech therapy, OT, ABA and special education from 18 months. Lift access, open Mon–Sat 9 am – 7 pm.',
   current: '/contact',
   breadcrumb: [['Centres', '/contact'], ['Electronic City Phase 1', PATH]],
   faqs,

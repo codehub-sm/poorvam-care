@@ -1,6 +1,6 @@
 import { html, bookButton, whatsappButton, breadcrumb, byline, serviceList, centreCard, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, steps, callout, weekPlan, more, split } from '../ui.mjs';
-import { STATS, DIRECTOR, LOCATIONS, SISTER } from '../site.mjs';
+import { STATS, DIRECTOR, LOCATIONS, SISTER, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const PATH = '/speech-therapy-whitefield-bangalore';
 const REVIEWED = '2026-10-11';
@@ -122,7 +122,7 @@ export default {
     ${head('What our speech therapists help with', 'From toddlers who are late to talk to school-age children with more complex needs.')}
     ${cards(helps.map((h) => ({ ...h, tone: 'blue' })), { cols: 3, compact: true })}
     ${callout('When online is not the right fit', 'Some children, often the youngest, find a screen hard to attend to. If so, we will say so after the assessment and suggest more centre visits.', 'info')}
-    ${callout('Check hearing first if you are unsure', `Frequent ear infections, or not turning to sounds, can point to hearing. Our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests children of all ages.`, 'info')}
+    ${callout('Check hearing first if you are unsure', `Frequent ear infections, or not turning to sounds, can point to hearing. ${CHILD_HEARING_NOTE}`, 'info')}
   </div>
 </section>
 

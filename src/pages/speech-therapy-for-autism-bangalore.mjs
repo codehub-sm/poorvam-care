@@ -1,6 +1,6 @@
 import { html, bookButton, callButton, breadcrumb, byline, centresBlock, areasBlock, ctaBand, faqSection, orgId, urlOf } from '../layout.mjs';
 import { head, cards, stats, callout, steps, signs, more, split, milestoneLadder, weekPlan } from '../ui.mjs';
-import { STATS, DIRECTOR, CONTACT, LOCATIONS, SISTER } from '../site.mjs';
+import { STATS, DIRECTOR, CONTACT, LOCATIONS, SISTER, CHILD_HEARING_NOTE } from '../site.mjs';
 
 const PATH = '/speech-therapy-for-autism-bangalore';
 const REVIEWED = '2026-10-11';
@@ -115,7 +115,7 @@ export default {
         'Loses words or skills they had',
       ])}`, milestoneLadder({ highlight: '18 months' }))}
     ${callout('See a paediatrician soon if your child loses words', 'A child who stops using words they had, or loses other skills, should be seen by a paediatrician or developmental paediatrician as well as a therapist.', 'warn')}
-    ${callout('For a diagnosis, see a developmental paediatrician', `We assess communication and plan therapy. A formal autism diagnosis comes from a developmental paediatrician. If hearing could be part of the picture, our sister clinic <a href="${SISTER.childHearing}" rel="noopener">${SISTER.name}</a> tests children's hearing in Electronic City.`, 'info')}
+    ${callout('For a diagnosis, see a developmental paediatrician', `We assess communication and plan therapy. A formal autism diagnosis comes from a developmental paediatrician. If hearing could be part of the picture, a hearing test comes first. ${CHILD_HEARING_NOTE}`, 'info')}
   </div>
 </section>
 
@@ -143,7 +143,7 @@ export default {
   <div class="wrap">
     ${head('Speech therapy alongside ABA and OT', 'Many autistic children need more than one kind of help. Every therapist works from your child\'s one plan.')}
     ${cards(team, { cols: 4 })}
-    <p class="mt-2">Led by <a href="/about#${DIRECTOR.id}">${DIRECTOR.name}</a>, ${DIRECTOR.credentials}, whose work over ${DIRECTOR.years} years centres on autism and speech delay. Late talker but not sure it is autism? Read about <a href="/speech-therapy-for-speech-delay-bangalore">speech delay</a>.</p>
+    <p class="mt-2">Led by <a href="/about#${DIRECTOR.id}">${DIRECTOR.name}</a>, ${DIRECTOR.credentials}, whose work over ${DIRECTOR.years} years centres on autism and speech delay. Late talker but not sure it is autism? Read about <a href="/speech-therapy-for-speech-delay-bangalore">speech delay</a>. For every therapy an autistic child may need, see <a href="/autism-therapy-for-children-bangalore">autism therapy</a>.</p>
     <div class="wrap--narrow">${byline('11 October 2026')}</div>
   </div>
 </section>
