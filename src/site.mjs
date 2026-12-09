@@ -248,10 +248,13 @@ export const CHILD_HEARING_NOTE = `Ask your paediatrician or an ENT doctor to ar
 /**
  * Speech therapy for adults (owner, 2026-12-08): speech, voice and stammering
  * therapy is offered to every age from 18 months, including adults, and the
- * team sees people after a stroke. At both centres and online. Occupational
- * therapy, ABA, special education and the groups stay children's services
- * (STATS.ages). Nothing else about adult work is known (no swallowing therapy,
- * no hospital visits), so no page states it.
+ * team sees people after a stroke. At both centres and online.
+ * Owner, 2026-12-09: adults can also have occupational therapy, behaviour
+ * therapy (ABA) and counselling when needed (`others`). Special education and
+ * the groups stay children's services (STATS.ages). Where those adult sessions
+ * happen (centre or online) is not confirmed, so no page states it. Nothing
+ * else about adult work is known (no swallowing therapy, no physiotherapy, no
+ * hospital visits), so no page states it.
  */
 export const ADULT_SPEECH = {
   page: '/speech-therapy-for-adults-bangalore',
@@ -259,6 +262,7 @@ export const ADULT_SPEECH = {
   label: 'Speech therapy for adults',
   blurb: 'Stammering, voice problems and speech after a stroke, for teenagers and adults.',
   covers: ['stammering', 'voice problems', 'speech and language after a stroke'],
+  others: 'occupational therapy, behaviour therapy (ABA) and counselling',
 };
 
 export const NAV = [

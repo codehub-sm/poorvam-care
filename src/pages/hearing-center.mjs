@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: 'Is Poorvam Hearing part of Poorvam Care?',
-    a: `Yes. ${SISTER.name} is our sister clinic for hearing tests and hearing aids, in the same two buildings in Electronic City. Poorvam Care is the therapy side: speech therapy, OT, ABA and special education for children, and <a href="${ADULT_SPEECH.page}">speech, voice and stammering therapy for adults</a>.`,
+    a: `Yes. ${SISTER.name} is our sister clinic for hearing tests and hearing aids, in the same two buildings in Electronic City. Poorvam Care is the therapy side: speech therapy, OT, ABA and special education for children, and for adults <a href="${ADULT_SPEECH.page}">speech, voice and stammering therapy</a>, plus ${ADULT_SPEECH.others} when needed.`,
   },
   {
     q: 'My child has a speech delay. Should they have a hearing test first?',

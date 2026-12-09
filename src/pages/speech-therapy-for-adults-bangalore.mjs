@@ -48,7 +48,7 @@ const faqs = [
   },
   {
     q: 'Do you offer occupational therapy or counselling for adults?',
-    a: 'No. For adults we offer speech, voice and stammering therapy only. Our occupational therapy, behaviour therapy and special education are for children up to 14, and we do not offer counselling for adult mental health. Your doctor can refer you to a physiotherapist, an occupational therapist or a psychologist.',
+    a: `Yes, when needed. Alongside speech therapy, our team sees adults for ${ADULT_SPEECH.others}. Tell us what you need on the first call and we will say who will see you. Special education is for children only, and we do not offer physiotherapy.`,
   },
   {
     q: 'How much does speech therapy for adults cost?',
@@ -174,7 +174,7 @@ export default {
       { icon: 'video', tone: 'sky', title: 'Online', text: `45-minute video sessions in ${langs}, from home or the office.`, href: ADULT_SPEECH.onlinePage },
       { icon: 'ear', tone: 'teal', title: 'Hearing checked too', text: `Hearing tests and hearing aids for adults are at ${SISTER.name}, in the same two buildings.`, href: '/hearing-center' },
     ], { cols: 3 })}
-    ${callout('What we do not offer adults', 'For adults we offer speech, voice and stammering therapy only. Occupational therapy, behaviour therapy and special education at Poorvam Care are for children, and we do not offer counselling for adult mental health.', 'info')}
+    ${callout('More than speech, if you need it', `Adults can also see our team for ${ADULT_SPEECH.others}. Special education at Poorvam Care is for children, and we do not offer physiotherapy.`, 'info')}
     <p class="mt-2">The team is led by <a href="/about#${DIRECTOR.id}">${DIRECTOR.name}</a>, ${DIRECTOR.credentials}, with ${DIRECTOR.years} years in practice. Looking for a child? See <a href="/speech-therapy-electronic-city">speech therapy for children</a>.</p>
   </div>
 </section>
