@@ -1,6 +1,6 @@
 import { html, bookButton, callButton, breadcrumb, ctaBand, esc } from '../layout.mjs';
 import { cards, stats } from '../ui.mjs';
-import { STATS, DIRECTOR, CONTACT, LOCATIONS, HOURS, ONLINE, SUMMER_CAMP } from '../site.mjs';
+import { STATS, DIRECTOR, CONTACT, LOCATIONS, HOURS, ONLINE, SUMMER_CAMP, ADULT_SPEECH } from '../site.mjs';
 
 const PATH = '/faq';
 const CRUMB = [['Questions', PATH]];
@@ -49,7 +49,7 @@ const GROUPS = [
       },
       {
         q: 'Do you offer speech therapy for adults?',
-        a: 'Yes. Speech, voice and stammering therapy is open to every age from 18 months, including teenagers and adults, and we see people recovering speech and language after a stroke, at both centres and online. Adults can also have occupational therapy, behaviour therapy (ABA) and counselling when needed. Special education is for children up to 14. <a href="/speech-therapy-for-adults-bangalore">Speech therapy for adults</a>.',
+        a: `Yes. Speech, voice and stammering therapy is open to every age from 18 months, including teenagers and adults, and we see people recovering speech and language after a stroke, at both centres and online. Adults can also have ${ADULT_SPEECH.others} when needed. Special education is for children up to 14. <a href="${ADULT_SPEECH.page}">Speech therapy for adults</a>.`,
       },
       {
         q: 'How do I choose between therapy centres?',
