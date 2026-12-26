@@ -380,6 +380,16 @@
     "status": "301"
   },
   {
+    "source": "/enquiry-form/",
+    "target": "/enquiry-form",
+    "status": "301"
+  },
+  {
+    "source": "/enquiry-form/index.html",
+    "target": "/enquiry-form",
+    "status": "301"
+  },
+  {
     "source": "/faq/",
     "target": "/faq",
     "status": "301"
@@ -787,6 +797,11 @@
   {
     "source": "/electronic-city-phase-2",
     "target": "/electronic-city-phase-2/index.html",
+    "status": "200"
+  },
+  {
+    "source": "/enquiry-form",
+    "target": "/enquiry-form/index.html",
     "status": "200"
   },
   {

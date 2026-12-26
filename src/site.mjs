@@ -217,6 +217,8 @@ export const ONLINE = {
 export const LEAD_SINKS = {
   theraflowApi: 'https://api.theraflow.in',
   theraflowSlug: 'poorvam',
+  /** Serves the public forms a page can embed. */
+  theraflowForms: process.env.THERAFLOW_FORMS || 'https://go.theraflow.in',
   sheet: 'https://script.google.com/macros/s/AKfycbzlz71svz_5jZu8xw5_V6pHZlEPI53zPtg9Ye4UcDm8Eet8zKi4A62mlkxIxr7SgLilWg/exec',
   web3forms: 'https://api.web3forms.com/submit',
   // Public by design: it authorises delivery to one inbox and cannot read anything.
